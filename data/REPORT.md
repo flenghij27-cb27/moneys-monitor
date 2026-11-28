@@ -1,7 +1,7 @@
 # Moneys Monitor - Report di mercato
 
-Generato: `2026-11-28T15:11:36+00:00`  
-Finestra: `2026-06-27T12:45:09.844913+00:00` -> `2026-11-28T15:11:04+00:00` (584 snapshot, 31 asset)
+Generato: `2026-11-28T22:24:47+00:00`  
+Finestra: `2026-06-27T12:45:09.844913+00:00` -> `2026-11-28T22:24:14+00:00` (585 snapshot, 31 asset)
 
 > Le change_pct salvate nello schema v1 sono errate (prev_close congelato). Questo report le ignora e ricalcola tutto dalla serie osservata.
 
@@ -10,22 +10,22 @@ Finestra: `2026-06-27T12:45:09.844913+00:00` -> `2026-11-28T15:11:04+00:00` (584
 
 | Orizzonte | Risk-on medio | Risk-off medio | Spread |
 |---|---:|---:|---:|
-| 1d | -0.26% | 0.00% | **-0.26 pp** |
-| 1w | -1.75% | 0.00% | **-1.75 pp** |
-| 1m | -8.19% | 0.00% | **-8.19 pp** |
-| 3m | -12.46% | 0.00% | **-12.46 pp** |
-| 6m | -1.65% | 16.88% | **-18.53 pp** |
+| 1d | -0.31% | 0.00% | **-0.31 pp** |
+| 1w | -1.80% | 0.00% | **-1.80 pp** |
+| 1m | -8.24% | 0.00% | **-8.24 pp** |
+| 3m | -12.50% | 0.00% | **-12.50 pp** |
+| 6m | -1.71% | 16.88% | **-18.59 pp** |
 
 ## Outlier 1d
 
 | # | Migliori | % | | Peggiori | % |
 |--:|---|--:|---|---|--:|
 | 1 | Gas naturale | 6.45% | | Petrolio WTI | -8.14% |
-| 2 | Nasdaq Composite | 2.31% | | Solana | -2.17% |
-| 3 | VIX (volatilita) | 1.67% | | Ethereum | -1.37% |
+| 2 | Nasdaq Composite | 2.31% | | Solana | -2.39% |
+| 3 | VIX (volatilita) | 1.67% | | Ethereum | -1.67% |
 | 4 | Dow Jones | 1.18% | | Petrolio Brent | -1.23% |
 | 5 | Indice dollaro Fed (broad) | 0.77% | | US 10Y Treasury Yield | -1.22% |
-| 6 | FTSE MIB | 0.00% | | US 30Y Treasury Yield | -1.13% |
+| 6 | FTSE MIB | 0.00% | | Bitcoin | -1.14% |
 
 ## Outlier 1w
 
@@ -33,18 +33,18 @@ Finestra: `2026-06-27T12:45:09.844913+00:00` -> `2026-11-28T15:11:04+00:00` (584
 |--:|---|--:|---|---|--:|
 | 1 | VIX (volatilita) | 9.12% | | Petrolio WTI | -23.77% |
 | 2 | Gas naturale | 6.45% | | Petrolio Brent | -20.33% |
-| 3 | Dow Jones | 3.42% | | Ethereum | -6.20% |
+| 3 | Dow Jones | 3.42% | | Ethereum | -6.48% |
 | 4 | Indice dollaro Fed (broad) | 1.81% | | US 5Y Treasury Yield | -4.91% |
-| 5 | USD/JPY | 0.48% | | Solana | -4.68% |
+| 5 | USD/JPY | 0.48% | | Solana | -4.89% |
 | 6 | FTSE MIB | 0.00% | | US 10Y Treasury Yield | -4.34% |
 
 ## Outlier 1m
 
 | # | Migliori | % | | Peggiori | % |
 |--:|---|--:|---|---|--:|
-| 1 | VIX (volatilita) | 52.97% | | Ethereum | -26.21% |
-| 2 | Gas naturale | 18.53% | | Bitcoin | -21.67% |
-| 3 | Petrolio Brent | 0.87% | | Solana | -21.25% |
+| 1 | VIX (volatilita) | 52.97% | | Ethereum | -26.44% |
+| 2 | Gas naturale | 18.53% | | Bitcoin | -21.70% |
+| 3 | Petrolio Brent | 0.87% | | Solana | -21.42% |
 | 4 | FTSE MIB | 0.00% | | Nasdaq Composite | -7.03% |
 | 5 | Euro Stoxx 50 | 0.00% | | S&P 500 | -5.78% |
 | 6 | Nikkei 225 | 0.00% | | US 5Y Treasury Yield | -3.93% |
@@ -54,7 +54,7 @@ Finestra: `2026-06-27T12:45:09.844913+00:00` -> `2026-11-28T15:11:04+00:00` (584
 | Coppia | Corr. 20g | A | B | Divergenza |
 |---|--:|--:|--:|--:|
 | S&P 500 vs VIX (volatilita) | -0.230 | -5.78% | 52.97% | **-58.75 pp** |
-| S&P 500 vs Bitcoin | 0.027 | -5.78% | -21.67% | **15.89 pp** |
+| S&P 500 vs Bitcoin | 0.027 | -5.78% | -21.70% | **15.92 pp** |
 | S&P 500 vs Oro (spot) | 0.009 | -5.78% | 0.00% | **-5.78 pp** |
 | Petrolio WTI vs Petrolio Brent | 0.778 | -2.28% | 0.87% | **-3.15 pp** |
 | US 10Y Treasury Yield vs Oro (spot) | 0.093 | -3.00% | 0.00% | **-3.00 pp** |
@@ -90,9 +90,9 @@ Curva USA: 10Y-2Y **24.0 bp**, 30Y-10Y **39.0 bp**, invertita: **no**
 | Petrolio Brent | 91.8000 | 0.87% | 137.94% | -29.82% |
 | Petrolio WTI | 82.2400 | -2.28% | 92.73% | -23.77% |
 | Gas naturale | 3.3000 | 18.53% | 91.67% | -19.84% |
-| Solana | 70.5252 | -21.25% | 60.61% | -44.65% |
-| Ethereum | 1 647.6071 | -26.21% | 49.48% | -41.49% |
-| Bitcoin | 59 310.7488 | -21.67% | 38.81% | -32.79% |
+| Solana | 70.3689 | -21.42% | 60.67% | -44.65% |
+| Ethereum | 1 642.5727 | -26.44% | 49.49% | -41.49% |
+| Bitcoin | 59 286.0998 | -21.70% | 38.81% | -32.79% |
 | Nasdaq Composite | 24 129.5000 | -7.03% | 32.51% | -14.54% |
 | S&P 500 | 7 182.7800 | -5.78% | 32.43% | -11.62% |
 | Dow Jones | 50 774.9400 | -3.24% | 26.56% | -11.41% |
