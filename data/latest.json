@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "collected_at_utc": "2026-11-29T02:28:07+00:00",
+  "collected_at_utc": "2026-11-29T15:13:35+00:00",
   "prices": {
     "^GSPC": {
       "label": "S&P 500",
@@ -269,54 +269,54 @@
       "asset_class": "crypto",
       "ok": true,
       "source": "coingecko",
-      "price": 59301.25085630478,
+      "price": 59858.259850484574,
       "currency": "USD",
       "market_date": "2026-11-29",
       "stale": false,
-      "ts": 1795919220,
+      "ts": 1795965120,
       "prev_close": 59871.66911,
       "prev_close_source": "daily_series",
-      "chg_1d_pct": -0.953,
-      "chg_5d_pct": -0.766,
-      "chg_1m_pct": -20.657,
-      "chg_3m_pct": -28.963,
-      "vol20_ann_pct": 36.99
+      "chg_1d_pct": -0.022,
+      "chg_5d_pct": 0.166,
+      "chg_1m_pct": -19.912,
+      "chg_3m_pct": -28.296,
+      "vol20_ann_pct": 37.51
     },
     "ETH-USD": {
       "label": "Ethereum",
       "asset_class": "crypto",
       "ok": true,
       "source": "coingecko",
-      "price": 1643.7640615159185,
+      "price": 1655.9439543631067,
       "currency": "USD",
       "market_date": "2026-11-29",
       "stale": false,
-      "ts": 1795919220,
+      "ts": 1795965140,
       "prev_close": 1661.10904,
       "prev_close_source": "daily_series",
-      "chg_1d_pct": -1.044,
-      "chg_5d_pct": -2.038,
-      "chg_1m_pct": -22.624,
-      "chg_3m_pct": -38.846,
-      "vol20_ann_pct": 49.96
+      "chg_1d_pct": -0.311,
+      "chg_5d_pct": -1.312,
+      "chg_1m_pct": -22.051,
+      "chg_3m_pct": -38.393,
+      "vol20_ann_pct": 50.25
     },
     "SOL-USD": {
       "label": "Solana",
       "asset_class": "crypto",
       "ok": true,
       "source": "coingecko",
-      "price": 70.40053475588029,
+      "price": 71.89602963712045,
       "currency": "USD",
       "market_date": "2026-11-29",
       "stale": false,
-      "ts": 1795919180,
+      "ts": 1795965150,
       "prev_close": 71.585412,
       "prev_close_source": "daily_series",
-      "chg_1d_pct": -1.655,
-      "chg_5d_pct": 1.126,
-      "chg_1m_pct": -18.53,
-      "chg_3m_pct": -40.75,
-      "vol20_ann_pct": 54.8
+      "chg_1d_pct": 0.434,
+      "chg_5d_pct": 3.274,
+      "chg_1m_pct": -16.8,
+      "chg_3m_pct": -39.492,
+      "vol20_ann_pct": 55.77
     },
     "GC=F": {
       "label": "Oro (spot)",
@@ -662,7 +662,7 @@
     }
   },
   "_meta": {
-    "elapsed_s": 32.5,
+    "elapsed_s": 32.3,
     "tickers_ok": 31,
     "tickers_total": 36,
     "carry_forward": 14,
@@ -694,6 +694,11 @@
   },
   "news": {
     "CNBC Business": [
+      {
+        "title": "Netflix's gaming strategy is maturing. Will it pay off?",
+        "link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+        "pub_date": "Sun, 29 Nov 2026 13:00:01 GMT"
+      },
       {
         "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
         "link": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
@@ -748,14 +753,39 @@
         "title": "Pizza chains are under pressure. GLP-1 use is only one part of the problem",
         "link": "https://www.cnbc.com/2026/11/22/pizza-chains-sales-glp-1-demand.html",
         "pub_date": "Sun, 22 Nov 2026 13:00:01 GMT"
-      },
-      {
-        "title": "Ex-GM CEO on Mary Barra succession planning: 'It's going to be tough'",
-        "link": "https://www.cnbc.com/2026/11/20/gm-ceo-succession-mary-barra-dan-akerson.html",
-        "pub_date": "Fri, 20 Nov 2026 15:50:27 GMT"
       }
     ],
     "MarketWatch": [
+      {
+        "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+        "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+        "pub_date": "Sun, 29 Nov 2026 15:00:00 GMT"
+      },
+      {
+        "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+        "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+        "pub_date": "Sun, 29 Nov 2026 14:37:00 GMT"
+      },
+      {
+        "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
+        "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+        "pub_date": "Sun, 29 Nov 2026 14:00:00 GMT"
+      },
+      {
+        "title": "My friends play ‘credit-card roulette’ to see who pays for dinner — but one ‘winner’ still Venmoed me afterward. Should I say something?",
+        "link": "https://www.marketwatch.com/story/my-friends-play-credit-card-roulette-to-see-who-pays-for-dinner-but-one-winner-still-venmoed-me-afterward-should-i-say-something-0a657eee?mod=mw_rss_topstories",
+        "pub_date": "Sun, 29 Nov 2026 13:34:00 GMT"
+      },
+      {
+        "title": "How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images",
+        "link": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories",
+        "pub_date": "Sun, 29 Nov 2026 12:36:00 GMT"
+      },
+      {
+        "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+        "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+        "pub_date": "Sun, 29 Nov 2026 12:26:00 GMT"
+      },
       {
         "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
         "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
@@ -775,88 +805,58 @@
         "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
         "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
         "pub_date": "Sat, 28 Nov 2026 18:03:00 GMT"
-      },
-      {
-        "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-        "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-        "pub_date": "Sat, 28 Nov 2026 16:00:00 GMT"
-      },
-      {
-        "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
-        "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-        "pub_date": "Sat, 28 Nov 2026 15:30:00 GMT"
-      },
-      {
-        "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-        "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-        "pub_date": "Sat, 28 Nov 2026 15:00:00 GMT"
-      },
-      {
-        "title": "What’s the most tax-efficient way to donate to charity?",
-        "link": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
-        "pub_date": "Sat, 28 Nov 2026 14:27:00 GMT"
-      },
-      {
-        "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-        "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
-        "pub_date": "Sat, 28 Nov 2026 14:01:00 GMT"
-      },
-      {
-        "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-        "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-        "pub_date": "Sat, 28 Nov 2026 13:30:00 GMT"
       }
     ],
     "Investing.com": [
       {
-        "title": "Iran war threatens Saudi energy infrastructure as Houthi attacks intensify",
+        "title": "Bitmine Immersion earnings up next as ETH staking model eyes profit",
+        "link": "https://www.investing.com/news/earnings/bitmine-immersion-earnings-up-next-as-eth-staking-model-eyes-profit-93CH-5054520",
+        "pub_date": "2026-11-29 14:37:46"
+      },
+      {
+        "title": "Driven Brands earnings on deck as Take 5 faces competitive pressure",
+        "link": "https://www.investing.com/news/earnings/driven-brands-earnings-on-deck-as-take-5-faces-competitive-pressure-93CH-5054519",
+        "pub_date": "2026-11-29 14:36:53"
+      },
+      {
+        "title": "Hub Group earnings on deck: Can Q3 signal a turnaround amid restatement crisis?",
+        "link": "https://www.investing.com/news/earnings/hub-group-earnings-on-deck-can-q3-signal-a-turnaround-amid-restatement-crisis-93CH-5054517",
+        "pub_date": "2026-11-29 14:36:00"
+      },
+      {
+        "title": "Savara investors brace for earnings after FDA misses MOLBREEVI deadline",
+        "link": "https://www.investing.com/news/earnings/savara-investors-brace-for-earnings-after-fda-misses-molbreevi-deadline-93CH-5054516",
+        "pub_date": "2026-11-29 14:35:05"
+      },
+      {
+        "title": "Volatile stock market confronts jobs data, rate view as next tests",
+        "link": "https://www.investing.com/news/economy-news/volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests-5054510",
+        "pub_date": "2026-11-29 14:00:18"
+      },
+      {
+        "title": "Iran’s Khamenei orders intelligence overhaul as Houthi strikes target Saudi  sites",
         "link": "https://www.investing.com/news/economy-news/iran-war-threatens-saudi-energy-infrastructure-as-houthi-attacks-intensify-5054480",
-        "pub_date": "2026-11-29 02:21:10"
+        "pub_date": "2026-11-29 13:50:59"
       },
       {
-        "title": "College Board cyberattack exposes user data, disrupts account registration",
-        "link": "https://www.investing.com/news/economy-news/college-board-cyberattack-exposes-user-data-disrupts-account-registration-5054479",
-        "pub_date": "2026-11-29 01:38:36"
+        "title": "Louis Vuitton to replace China chief DiCicco amid steep sales slump - Bloomberg",
+        "link": "https://www.investing.com/news/company-news/louis-vuitton-to-replace-china-chief-dicicco-amid-steep-sales-slump--bloomberg-5054508",
+        "pub_date": "2026-11-29 13:32:30"
       },
       {
-        "title": "Health in Tech executive sells $10,733 in stock",
-        "link": "https://www.investing.com/news/insider-trading-news/health-in-tech-executive-sells-10733-in-stock-93CH-5054477",
-        "pub_date": "2026-11-29 01:31:02"
+        "title": "GE HealthCare unit submits two new brain MRI AI tools to FDA",
+        "link": "https://www.investing.com/news/company-news/ge-healthcare-unit-submits-two-new-brain-mri-ai-tools-to-fda-93CH-5054507",
+        "pub_date": "2026-11-29 13:04:31"
       },
       {
-        "title": "Saba Capital buys $3,884 in Gabelli Healthcare & WellnessRx Trust",
-        "link": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-3884-in-gabelli-healthcare--wellnessrx-trust-93CH-5054471",
-        "pub_date": "2026-11-29 01:15:48"
+        "title": "Democrats target ’GRATs’ tax loophole favored by US tech billionaires, FT reports",
+        "link": "https://www.investing.com/news/economy-news/democrats-target-grats-tax-loophole-favored-by-us-tech-billionaires-ft-reports-5054505",
+        "pub_date": "2026-11-29 12:52:19"
       },
       {
-        "title": "Saba Capital sells $472,305 in PIMCO dynamic income strategy fund",
-        "link": "https://www.investing.com/news/insider-trading-news/saba-capital-sells-472305-in-pimco-dynamic-income-strategy-fund-93CH-5054470",
-        "pub_date": "2026-11-29 01:15:42"
-      },
-      {
-        "title": "Argentina’s bid to stop UK oil activity near Falklands rejected by international court",
-        "link": "https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314",
-        "pub_date": "2026-11-29 01:12:18"
-      },
-      {
-        "title": "Iran used SpaceX’s Starlink in attacks on U.S. forces - Washington Post",
-        "link": "https://www.investing.com/news/economy-news/iran-used-spacexs-starlink-in-attacks-on-us-forces--washington-post-5054463",
-        "pub_date": "2026-11-29 00:58:28"
-      },
-      {
-        "title": "Angel Oak portfolio manager buys $12,530 in trust stock",
-        "link": "https://www.investing.com/news/insider-trading-news/angel-oak-portfolio-manager-buys-12530-in-trust-stock-93CH-5054461",
-        "pub_date": "2026-11-29 00:45:43"
-      },
-      {
-        "title": "Iran used Starlink in attacks on US forces, Washington Post reports",
-        "link": "https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432",
-        "pub_date": "2026-11-29 00:36:17"
-      },
-      {
-        "title": "Kaltura officer sells $13,489 in common stock",
-        "link": "https://www.investing.com/news/insider-trading-news/kaltura-officer-sells-13489-in-common-stock-93CH-5054456",
-        "pub_date": "2026-11-29 00:30:58"
+        "title": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 0.86%",
+        "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-086-5054504",
+        "pub_date": "2026-11-29 12:45:03"
       }
     ],
     "Yahoo Finance": [],
@@ -924,14 +924,39 @@
     ],
     "Google News Mkts": [
       {
+        "title": "Treasury Yields Rise After Huang Returns as Nvidia CEO; European Bond Yields Slip - WSJ",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ01XVnNSdmRPYmYxOWNxejJQZ3Zsa3Ywa21rWWNDSi0ydnk5N0RjZ1BNQS1BRnNuSlZDcXpkUkZ4QkQ0V25rLUQ1MjRMa2hsRWlOQy1HOVRadlBZcG5TT3NIZ0duRDJvb0JGVHc4ZFE4dlVQSDBQcDhuMTFsdkRuRGQ4djl3bDE4c3lpMjEzU0dZWHo1dlNRTWo5LThIMHZtVk9iVjhoWGR1azJKUEE?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 06:50:49 GMT"
+      },
+      {
+        "title": "4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17% - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWDNLVGs1MER0VzAyZmJEUHg2ZGUyUUt5bDhnaElLMVNtSnI1UmdaLUU5UjQ3VTNsN2NIZ3hqRG1PLVRxejVMMlZoOFRuN2N2NTNKWVN3ajA2T2xpUDBIcDY5ZXBMNjBRMlpIZkRnVWxGR0ZVNmM3amVKWmM0QlNfWFB5ZjZaekYtTVBtLWZZUUh5ZThQVWc?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 03:27:00 GMT"
+      },
+      {
+        "title": "Debt yields end mixed as bond offers drive activity - BusinessWorld Online",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYS1qQV9DajhtV2hjb01SdUJDOWIyWVJONDZsZnhjSExoOGx3MV91Y2JUQXFmdlJmNjl4ZThNeFdmRkVuRXc4LUNQZE5qT1dPUXBRbkxXQkVPeGNJX2F4VlBHQzJSM3c5dVk5Q045d2k1Ty1vNE1Tb21LZGJ2QWZCR2dwRlNsWlgySGpfR2ExSHREbWVjenpCdzllSWRUYjBYU2tsTkRtbDByallmZE1HSw?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 11:09:08 GMT"
+      },
+      {
         "title": "AI stock sell-off complicates mortgage rates and 10-year yield - HousingWire",
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUY1RyT0gtY042a3ZrWmNqR1FrY0xENlI1QnFHcVBIYVVyWUpwVGVkWWloOHk1b0N4eUxiSU5iQmNtZWFqajhvSkVwOHl1THR0ekJCRUdpRFh3TU01aUxCT1lXSGJQb0tWZ0FiSzB1SVhZQzJTTUpR?oc=5",
         "pub_date": "Sat, 28 Nov 2026 18:51:32 GMT"
       },
       {
-        "title": "A strategist who called the dot-com bubble says markets are signaling a ‘great unwind’ - Business Insider",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZEc4V3hsbDlUNlVzOUtOOWVOcUEwVnEtV29zc3l5Q1JiTDVSdVkxUTdaUnZacW8tM1pIWTVQWVRrek1ERmQ2UklveHlHRUlBUDZlT3hBcnhFbllQSVlmT2tWU1V5OUxsWmVFZXpMcWI4c1k4XzY4NkY1cWdmS0s2Znh5SFZQaWNYdzF0MHhlNVYyZWhDLUFqcFVn?oc=5",
-        "pub_date": "Sat, 28 Nov 2026 10:25:00 GMT"
+        "title": "Philippine government bond yields end mixed as retail dollar bond offer boosts trading - Traders Union",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM2U2WElvZWlQUFVQeExuUmhVcFdPR0lQbFJRRWpTeU9RdEtzR2tFTnZsNTZzNFBhYUlJMDF2Q2M0aE5aNHNfQWtyRWRHRE9rejNsSTJ4UERxV1pfOXdtTkszbURTSTl4NkR0b1dSOEs5cXk4dExzVWNxS0lfS2VLdzJjR2lwVGdJNGRhYktNdlhCSFdKQVFLbXVWS3dlWlIx?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 11:28:22 GMT"
+      },
+      {
+        "title": "Foreign investors return to FAR bonds, invest ₹9,535 crore in November - Business Standard",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNTFWX2NLSGtnS1BUb1Jldk5Cek9VNVB2b1lDdjBZd0tsckt4TTFMSkc0dmIzdnVxdWtUSkFPbDhmck1CaWxFV3VVb3g5bDloWjVoRkxJNTBzUnh0MnZuYUl0RGVuY1NxTmVtRTJMcjFnZXp3RUdYUDVJSkk1b0ppZFpaQTdkTzczaGQ4dURTZEl6Z3NzTXI4dTdVc0pBbUdGaTRqRFQ4Z2Y4M1k5X2trMS1VdTdPa0V5MXp4cW9yYXdyX0F2bU1LbWYydTFZN2RB0gHWAUFVX3lxTE9pSEhqa2FQUERSMnhhQjk4Sk5zZ1g3QzJicDRlTzc5ajR2Zzk0alZrVjFMOFRoTUNhLTZMcHR2VE12SHpkSDAydG9IVDlMMFNRdlpCTUNfLVUxZVFhMGhRZEhldmJ4UHY5ZGVYYVpFbDF3MmJpMlhSRXhiVmM1ZEZDOTdObV9lMFNRUlRnTDJkZ3pocHlVU2JaZW5mS3lob3Q3SWxRcjNibHpBV3JhLUE4dDlKZGhYUE91eFJMQTZvanhwU0pqRndwSFkwT05Pa0pqM3Zrbmc?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 12:19:35 GMT"
+      },
+      {
+        "title": "Stocks rebound as Nvidia sparks AI rally: Weekly Market Recap - Beansprout - Singapore’s Leading Financial Insights Platform - Growbeansprout.com",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90dU9XQm1ld1dKcFpqN0c0VTBDOTdfTlFndHNCenplUFlSN0ZXR092SGlVeUd6enFXZlhxT1VzZHF5Y1ZVQVhzM0k4eDJSQ2JaY1hPLWRqTmpaUTh2YmNCSFhn?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 05:38:25 GMT"
       },
       {
         "title": "CoreWeave (NASDAQ: CRWV) Stock Surges 18% But Bond Market Tells A Different Story As AI Debt Risks Mount - Foreign Policy Journal",
@@ -939,49 +964,24 @@
         "pub_date": "Sat, 28 Nov 2026 20:18:33 GMT"
       },
       {
-        "title": "What Is a Business Development Company? Ares Capital, the Largest Publicly Traded One, Yields About 10%. - The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcVY4U3ZTYnNYeEtWQTVIRFNveVBnUnN0YzlhM0liS0FxTXgtRW00c2JsZkt1RTJ5OUdoOFJoTVI4UHJrMFVZV2dPbGlkNEdUQjdmR3Y5bUIzYzh0blN5S29ad2xfbjNvNlBPQ3JCc0N2SUhsemh2M2dWQkZJQktsdllUNXdzTHpBQ0FIVFdldUl2cmM4N21GcDg2T1dDS3VXYXVGbW9RTkJxSnRDRzc2RUNTSW5QXzZfWWpUOVNGOG1Obm1ybDBnM19kVGx2NWRHcy1pdThabXFuUQ?oc=5",
-        "pub_date": "Sat, 28 Nov 2026 13:45:02 GMT"
+        "title": "US Stock Market This Week - 2026-11-30 - TradingKey",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWUR3Q1VhQkpvUGo1eVU0TGRRU1hFcGVCb0hUWHZVQUJvemJaOFRienh1LU1FMk5OUWNSTzVkd2JFSmJkRVNlUUNOQ0x5VmJocVZJZWhFZUlBNVN0N1FMcFZuVlNsYjBnb3lRbC11MGhURVk5Q0xuYU5FQnh1YTBTNk0yM3JkcU9o?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 10:12:09 GMT"
       },
       {
-        "title": "Stocks rebound as Nvidia sparks AI rally: Weekly Market Recap - Beansprout - Singapore’s Leading Financial Insights Platform - Growbeansprout.com",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90dU9XQm1ld1dKcFpqN0c0VTBDOTdfTlFndHNCenplUFlSN0ZXR092SGlVeUd6enFXZlhxT1VzZHF5Y1ZVQVhzM0k4eDJSQ2JaY1hPLWRqTmpaUTh2YmNCSFhn?oc=5",
-        "pub_date": "Sun, 29 Nov 2026 02:27:12 GMT"
+        "title": "Housing market outlook: Zillow says mortgage rates will stay above 7% until at least mid-2027 - Fortune",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNDFmS1dBdFV3RTVnbFAyd3BGSGVWVGdpNGQ2OGI1em44T2Y3SVowX2NqMVRYNjNIZ3dpbHRfU3pGWndjZVZ5MnRYUzRQNm1fVmQ5a1Nycm5lSnFZMnlSLTJGRlBqbXNFeHlvVmRkV085TjVhaXVFcWdjQWZIVW1sMURmWUp2ZkdIemJOcDFETkJZM205ZlBrT3drUUVTMkt0X2o1ZV9pR0JZOUp1ZUE?oc=5",
+        "pub_date": "Sat, 28 Nov 2026 16:27:00 GMT"
       },
       {
-        "title": "Can Brokerage Stocks Yielding 9% Rebound Amid a Trading Slump and Bond Losses? - IT조선",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KZk5Ha2lkMnlYOU95WlRoT1lUcEFfcnhwTExGS1EyMnZEVTk3Zl9WbjdZTEQtNXZsTmZIRVNfVTB4QUZBSTczTnFJc2YwX3ZETjFDLXIwQWxUV2swakgtQzd2Ni1vbnQ1c0c0NUlFdmzSAXRBVV95cUxPNTlGRnpwNmJWdFR0a3JrbVNhdHNSTVFxQm1UbUN2b0xTV2t6bzlNQTN4QW1TY3lpVDRwM05pcUhnTVJCU21aUnVUTnpxd1JWdGx0R1Y4UXRIRjlSSm5NOUUwTGZyQnVqOUNwa21qUTlvblJVOA?oc=5",
-        "pub_date": "Sat, 28 Nov 2026 16:06:36 GMT"
+        "title": "Yields rise as tech stocks extend rebound - Malaya Business Insight",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkVsMldNSEExdF9vdFgtbDlzdUx5b2pYcnJxMDAxYUJmMVJFWnJJUUYxV05fS05VaW5VeWR3cnltWEtSRF96bnBBSHJmRDc5clVySU93ei1rTmxZeHZuemdfbXdhczE3R2VWOVVoSmVxRVVXWFc5VWlCeld0cl82TjdsWGpFaU0?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 13:11:00 GMT"
       },
       {
-        "title": "\"Sex, Lies, and Nvidia,\" Show Business on the Stock Market, \"Dove\" Lands at the ECB - Oninvest",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVnQxQ21RUTdRWEh4VTFtbTJHZE5sQndkZjZDWkFFZmh1OVZpcmVmeURlUi12X2p4NndQVDY0aE1KUnNOLU4zUmRtOUJVSGNPT2hWdy03dnhNb3g0c3hzRkl6aWp6LWNfSDlabHZmX25NNG9sY09feXE3a2N0QmNvTzZCb3UyeFl3bTcya3hsQ09uWjNaYUhlUlg2Ry1WZEEtMmY1T3dUYVhTeVU?oc=5",
-        "pub_date": "Sat, 28 Nov 2026 08:01:00 GMT"
-      },
-      {
-        "title": "Global Stocks Rebound as AI Fears Ease, but Bond Yields, Fed Rate Outlook Keep Investors Cautious - Tekedia",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWlYtYTJnb1Eza3JVdUlOSE1jbDBYZ1RHMTdoRGFVVzY5Z191ZWthQXlRWHQxYjgtT0RLTTl6TVRHNXhXZmE1MHJHQ0RCWEVGZmMzOEU1aUQyOG15akU1M09DWkphdnBqTGNLMzJBdm9nUWdHUnZTQlpfSUk4clBlX1d4VS1kbmpCeEYxMzFXYy1rQ1FuS0loSXZvNUZPX3M5aHBYS3R1S0FXeGJVcHlsWVZ0S0RYSW15V3VYcA?oc=5",
-        "pub_date": "Sat, 28 Nov 2026 05:06:28 GMT"
-      },
-      {
-        "title": "Credit risk in software sector surges as loan yields hit 13% - Crypto Briefing",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yRkZiakVBdHYxaVExSUIxVXp2ZFVwQ1NyLWtwTVltbzdRaHotLXFQeU9JUXRTVGhVS0c1cUxZQVNMeUpneUZwXzdaenRHRkEySFBTS0htUnhkakpUYmVuOENFWDVNMnY1WXFKSEVSZzhmOXRLZDh1bVEyMTZsZw?oc=5",
-        "pub_date": "Sat, 28 Nov 2026 20:20:26 GMT"
-      },
-      {
-        "title": "Bond market to stay cautious ahead of RBI policy: Equirus - The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekE0N0R5VVRYN2cyUlFITmtGOXVRY2o0dVdfRWlGd3J6LWx3blAyc3lSTjFtcExfVGZHLXpfU0NOamd6UG9BZTcxaWg0OEZGMEE2aVRXUEdxQ1hVRnhWNmxpS19NX1J1YkRGN25sZmR3Q1lveXBLM0pvUy03ZGwtMTVNTXdmTXJjdl8ySXdWcWtQMHhnZmxTbWQ5Vy1aTGdFTWlwdGk2QzJuWUNiX3FuTVZvYVdrTm14TGJpS1g5VFFfNURxSHExOWdkVi0wd9IBxwFBVV95cUxQQ1dCYXdlbk1HWGpMWHhLSEgwNUZheDMyMFhuNzREbUwzQTdkQk9MaFF6NHlvRVNpNENKYmZjSExFb2dORU84RTY3NUVuTlJuSmtLMTNreG4zZ3dGanhybnBnQnFzeGd0dWFPRHVrMlVjR2R4X1dvb3ZrajZ4NFZGT2ZhT21PejY1bmtadG9OU0Rfa3AyMjROelNxdGVkZzBHXzBTMnA0Q29GVkhBOVdHM1NvekdjVWJHNC1hQlplQXF2MFNaVWZB?oc=5",
-        "pub_date": "Sat, 28 Nov 2026 06:13:58 GMT"
-      },
-      {
-        "title": "EUR/USD Slips as Rising Treasury Yields Lift Dollar Ahead of Key US and Eurozone Data - VT Markets",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS19BYjNPeUpxTUM0dWRyMUhpOGYwekpNZWRmQnVOMHh0amZVcFpTMnFRMDBCMlhQZkNuS1BkeHlLZW1hRTVXMXJhZEsxaEx0MlVLeW9zMHAtNDNUSW9ZMlBHa2JUTk1tNVl0X24xdmk5aFZ0YU9EUk1ZR0lJd1kxUDRIV2M1cDJFNHNEbGVmZmhqeFJoam5LaG9mRVdKYUgwZjJwVkI5RW84MHFFWlFod3VQbTUtdk1OeVZ5VXkyRGJpSVhQTFhyODczc2Z2eHc?oc=5",
-        "pub_date": "Sat, 28 Nov 2026 20:46:31 GMT"
-      },
-      {
-        "title": "Euro Faces Downward Pressure Against Dollar and Yen as Intervention Warnings and Stock Weakness Weigh - BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zV21vOVFtZU55azJsLXlyUVJxN3FYU2tzbTNPUG44cnNRdXk4SWYwU1FqcjhITmJQN1oyMzgwSFFZaDhjM3V2OVp4S0txR29rNkpQMU5hZnFBOHE1Z0NWQ1pLZmpQRjFaR1RkNlBZMkM2M016VkE?oc=5",
-        "pub_date": "Sat, 28 Nov 2026 04:35:00 GMT"
+        "title": "3 Canadian Dividend Stocks With Yields Up To 3% - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTXVqaUJ4VENaRkxGS1JEMWNJYUFheFA5Rmp5bXExRWhzcDBpS0JOOHhKMEFTV1VabmNmTTFpYW1rbW5wWXI0aWE3UHRTV3RlS2MySUd3QzZNLTVKZlhVQ1hsQ0lGcXJ6cVdyNjBmd3QydVlEczdaeEtLWUNxZDczUmJ3b3d6bER1aDA3eGpQVkl2WFEzeEp5QURCS1lvRW8?oc=5",
+        "pub_date": "Sun, 29 Nov 2026 02:10:00 GMT"
       }
     ]
   }
