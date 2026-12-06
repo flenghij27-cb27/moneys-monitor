@@ -1,9 +1,9 @@
 {
-  "generato_utc": "2026-12-06T02:34:23+00:00",
+  "generato_utc": "2026-12-06T15:21:38+00:00",
   "finestra": {
     "da": "2026-06-27T12:45:09.844913+00:00",
-    "a": "2026-12-06T02:33:53+00:00",
-    "snapshot": 602,
+    "a": "2026-12-06T15:21:07+00:00",
+    "snapshot": 603,
     "righe_schema_v1": 295
   },
   "qualita_dati": {
@@ -241,18 +241,18 @@
       "label": "Bitcoin",
       "asset_class": "crypto",
       "currency": "USD",
-      "last_price": 43685.84264169776,
+      "last_price": 46169.429026321704,
       "last_date": "2026-12-06",
       "n_osservazioni": 161,
       "returns_pct": {
-        "1d": 0.68,
-        "1w": -28.29,
-        "1m": -32.8,
-        "3m": -48.76,
-        "6m": -30.53,
+        "1d": 6.41,
+        "1w": -24.21,
+        "1m": -28.98,
+        "3m": -45.85,
+        "6m": -26.58,
         "1y": null
       },
-      "vol20_ann_pct": 69.33,
+      "vol20_ann_pct": 74.87,
       "max_drawdown_pct": -49.97,
       "peak_date": "2026-09-21",
       "trough_date": "2026-12-05"
@@ -441,18 +441,18 @@
       "label": "Ethereum",
       "asset_class": "crypto",
       "currency": "USD",
-      "last_price": 1363.9942958911727,
+      "last_price": 1431.4373145367738,
       "last_date": "2026-12-06",
       "n_osservazioni": 161,
       "returns_pct": {
-        "1d": 2.32,
-        "1w": -19.92,
-        "1m": -25.32,
-        "3m": -49.47,
-        "6m": -26.71,
+        "1d": 7.38,
+        "1w": -15.96,
+        "1m": -21.63,
+        "3m": -46.98,
+        "6m": -23.09,
         "1y": null
       },
-      "vol20_ann_pct": 66.77,
+      "vol20_ann_pct": 72.61,
       "max_drawdown_pct": -51.89,
       "peak_date": "2026-09-21",
       "trough_date": "2026-12-05"
@@ -461,18 +461,18 @@
       "label": "Solana",
       "asset_class": "crypto",
       "currency": "USD",
-      "last_price": 59.1945503419304,
+      "last_price": 61.43145445516942,
       "last_date": "2026-12-06",
       "n_osservazioni": 161,
       "returns_pct": {
-        "1d": 4.61,
-        "1w": -19.38,
-        "1m": -17.7,
-        "3m": -51.31,
-        "6m": -18.81,
+        "1d": 8.56,
+        "1w": -16.34,
+        "1m": -14.59,
+        "3m": -49.47,
+        "6m": -15.74,
         "1y": null
       },
-      "vol20_ann_pct": 73.19,
+      "vol20_ann_pct": 78.26,
       "max_drawdown_pct": -53.65,
       "peak_date": "2026-09-27",
       "trough_date": "2026-12-05"
@@ -682,6 +682,20 @@
     "1d": {
       "migliori": [
         {
+          "ticker": "SOL-USD",
+          "label": "Solana",
+          "asset_class": "crypto",
+          "chg_pct": 8.56,
+          "price": 61.43145445516942
+        },
+        {
+          "ticker": "ETH-USD",
+          "label": "Ethereum",
+          "asset_class": "crypto",
+          "chg_pct": 7.38,
+          "price": 1431.4373145367738
+        },
+        {
           "ticker": "BZ=F",
           "label": "Petrolio Brent",
           "asset_class": "commodity",
@@ -689,32 +703,18 @@
           "price": 98.28
         },
         {
+          "ticker": "BTC-USD",
+          "label": "Bitcoin",
+          "asset_class": "crypto",
+          "chg_pct": 6.41,
+          "price": 46169.429026321704
+        },
+        {
           "ticker": "CL=F",
           "label": "Petrolio WTI",
           "asset_class": "commodity",
           "chg_pct": 5.45,
           "price": 86.72
-        },
-        {
-          "ticker": "SOL-USD",
-          "label": "Solana",
-          "asset_class": "crypto",
-          "chg_pct": 4.61,
-          "price": 59.1945503419304
-        },
-        {
-          "ticker": "ETH-USD",
-          "label": "Ethereum",
-          "asset_class": "crypto",
-          "chg_pct": 2.32,
-          "price": 1363.9942958911727
-        },
-        {
-          "ticker": "BTC-USD",
-          "label": "Bitcoin",
-          "asset_class": "crypto",
-          "chg_pct": 0.68,
-          "price": 43685.84264169776
         },
         {
           "ticker": "^VIX",
@@ -952,8 +952,8 @@
           "ticker": "BTC-USD",
           "label": "Bitcoin",
           "asset_class": "crypto",
-          "chg_pct": -28.29,
-          "price": 43685.84264169776
+          "chg_pct": -24.21,
+          "price": 46169.429026321704
         },
         {
           "ticker": "BZ=F",
@@ -963,18 +963,11 @@
           "price": 98.28
         },
         {
-          "ticker": "ETH-USD",
-          "label": "Ethereum",
-          "asset_class": "crypto",
-          "chg_pct": -19.92,
-          "price": 1363.9942958911727
-        },
-        {
           "ticker": "SOL-USD",
           "label": "Solana",
           "asset_class": "crypto",
-          "chg_pct": -19.38,
-          "price": 59.1945503419304
+          "chg_pct": -16.34,
+          "price": 61.43145445516942
         },
         {
           "ticker": "CL=F",
@@ -982,6 +975,13 @@
           "asset_class": "commodity",
           "chg_pct": -16.11,
           "price": 86.72
+        },
+        {
+          "ticker": "ETH-USD",
+          "label": "Ethereum",
+          "asset_class": "crypto",
+          "chg_pct": -15.96,
+          "price": 1431.4373145367738
         },
         {
           "ticker": "GBPUSD=X",
@@ -1119,22 +1119,22 @@
           "ticker": "BTC-USD",
           "label": "Bitcoin",
           "asset_class": "crypto",
-          "chg_pct": -32.8,
-          "price": 43685.84264169776
+          "chg_pct": -28.98,
+          "price": 46169.429026321704
         },
         {
           "ticker": "ETH-USD",
           "label": "Ethereum",
           "asset_class": "crypto",
-          "chg_pct": -25.32,
-          "price": 1363.9942958911727
+          "chg_pct": -21.63,
+          "price": 1431.4373145367738
         },
         {
           "ticker": "SOL-USD",
           "label": "Solana",
           "asset_class": "crypto",
-          "chg_pct": -17.7,
-          "price": 59.1945503419304
+          "chg_pct": -14.59,
+          "price": 61.43145445516942
         },
         {
           "ticker": "^VIX",
@@ -1293,22 +1293,22 @@
           "ticker": "SOL-USD",
           "label": "Solana",
           "asset_class": "crypto",
-          "chg_pct": -51.31,
-          "price": 59.1945503419304
+          "chg_pct": -49.47,
+          "price": 61.43145445516942
         },
         {
           "ticker": "ETH-USD",
           "label": "Ethereum",
           "asset_class": "crypto",
-          "chg_pct": -49.47,
-          "price": 1363.9942958911727
+          "chg_pct": -46.98,
+          "price": 1431.4373145367738
         },
         {
           "ticker": "BTC-USD",
           "label": "Bitcoin",
           "asset_class": "crypto",
-          "chg_pct": -48.76,
-          "price": 43685.84264169776
+          "chg_pct": -45.85,
+          "price": 46169.429026321704
         },
         {
           "ticker": "^IXIC",
@@ -1467,22 +1467,22 @@
           "ticker": "BTC-USD",
           "label": "Bitcoin",
           "asset_class": "crypto",
-          "chg_pct": -30.53,
-          "price": 43685.84264169776
+          "chg_pct": -26.58,
+          "price": 46169.429026321704
         },
         {
           "ticker": "ETH-USD",
           "label": "Ethereum",
           "asset_class": "crypto",
-          "chg_pct": -26.71,
-          "price": 1363.9942958911727
+          "chg_pct": -23.09,
+          "price": 1431.4373145367738
         },
         {
           "ticker": "SOL-USD",
           "label": "Solana",
           "asset_class": "crypto",
-          "chg_pct": -18.81,
-          "price": 59.1945503419304
+          "chg_pct": -15.74,
+          "price": 61.43145445516942
         },
         {
           "ticker": "EURUSD=X",
@@ -1552,29 +1552,29 @@
   },
   "risk_appetite": {
     "1d": {
-      "risk_on_medio_pct": 0.53,
+      "risk_on_medio_pct": 2.0,
       "risk_off_medio_pct": 0.0,
-      "spread_pct": 0.53
+      "spread_pct": 2.0
     },
     "1w": {
-      "risk_on_medio_pct": -6.42,
+      "risk_on_medio_pct": -5.32,
       "risk_off_medio_pct": 0.0,
-      "spread_pct": -6.42
+      "spread_pct": -5.32
     },
     "1m": {
-      "risk_on_medio_pct": -8.15,
+      "risk_on_medio_pct": -7.09,
       "risk_off_medio_pct": 0.0,
-      "spread_pct": -8.15
+      "spread_pct": -7.09
     },
     "3m": {
-      "risk_on_medio_pct": -16.15,
+      "risk_on_medio_pct": -15.42,
       "risk_off_medio_pct": 0.0,
-      "spread_pct": -16.15
+      "spread_pct": -15.42
     },
     "6m": {
-      "risk_on_medio_pct": -8.14,
+      "risk_on_medio_pct": -6.81,
       "risk_off_medio_pct": 15.9,
-      "spread_pct": -24.05
+      "spread_pct": -22.72
     }
   },
   "divergenze": [
@@ -1583,8 +1583,8 @@
       "label": "S&P 500 vs Bitcoin",
       "correlazione_20g": 0.038,
       "chg_1m_a_pct": -1.8,
-      "chg_1m_b_pct": -32.8,
-      "divergenza_pp": 31.0
+      "chg_1m_b_pct": -28.98,
+      "divergenza_pp": 27.18
     },
     {
       "coppia": "^GSPC vs ^VIX",
