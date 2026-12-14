@@ -1,7 +1,7 @@
 # Moneys Monitor - Report di mercato
 
-Generato: `2026-12-13T21:00:57+00:00`  
-Finestra: `2026-06-27T12:45:09.844913+00:00` -> `2026-12-13T20:59:53+00:00` (618 snapshot, 31 asset)
+Generato: `2026-12-14T09:37:51+00:00`  
+Finestra: `2026-06-27T12:45:09.844913+00:00` -> `2026-12-14T09:37:18+00:00` (619 snapshot, 31 asset)
 
 > Le change_pct salvate nello schema v1 sono errate (prev_close congelato). Questo report le ignora e ricalcola tutto dalla serie osservata.
 
@@ -10,41 +10,41 @@ Finestra: `2026-06-27T12:45:09.844913+00:00` -> `2026-12-13T20:59:53+00:00` (618
 
 | Orizzonte | Risk-on medio | Risk-off medio | Spread |
 |---|---:|---:|---:|
-| 1d | 0.28% | 0.00% | **0.28 pp** |
-| 1w | -0.34% | 0.00% | **-0.34 pp** |
-| 1m | -6.53% | 0.00% | **-6.53 pp** |
-| 3m | -15.08% | 0.00% | **-15.08 pp** |
-| 6m | -8.64% | 6.97% | **-15.61 pp** |
+| 1d | -0.35% | 0.00% | **-0.35 pp** |
+| 1w | -2.29% | 0.00% | **-2.29 pp** |
+| 1m | -7.62% | 0.00% | **-7.62 pp** |
+| 3m | -14.95% | 0.00% | **-14.95 pp** |
+| 6m | -9.29% | 7.11% | **-16.41 pp** |
 
 ## Outlier 1d
 
 | # | Migliori | % | | Peggiori | % |
 |--:|---|--:|---|---|--:|
 | 1 | VIX (volatilita) | 26.53% | | Petrolio WTI | -2.89% |
-| 2 | Petrolio Brent | 3.13% | | Gas naturale | -1.59% |
-| 3 | Nasdaq Composite | 1.09% | | EUR/USD | -0.32% |
-| 4 | USD/JPY | 0.80% | | Dow Jones | -0.31% |
-| 5 | Ethereum | 0.78% | | US 30Y Treasury Yield | -0.19% |
-| 6 | Solana | 0.60% | | GBP/USD | -0.13% |
+| 2 | Petrolio Brent | 3.13% | | Bitcoin | -2.38% |
+| 3 | Nasdaq Composite | 1.09% | | Gas naturale | -1.59% |
+| 4 | USD/JPY | 0.80% | | Solana | -1.38% |
+| 5 | Indice dollaro Fed (broad) | 0.48% | | Ethereum | -1.15% |
+| 6 | S&P 500 | 0.28% | | EUR/USD | -0.32% |
 
 ## Outlier 1w
 
 | # | Migliori | % | | Peggiori | % |
 |--:|---|--:|---|---|--:|
 | 1 | VIX (volatilita) | 42.09% | | Petrolio WTI | -15.49% |
-| 2 | Gas naturale | 17.49% | | Petrolio Brent | -5.30% |
-| 3 | Ethereum | 4.00% | | S&P 500 | -4.59% |
-| 4 | Bitcoin | 2.47% | | Dow Jones | -3.48% |
-| 5 | Indice dollaro Fed (broad) | 2.40% | | US 10Y Treasury Yield | -2.95% |
-| 6 | USD/JPY | 1.96% | | GBP/USD | -2.93% |
+| 2 | Gas naturale | 17.49% | | Solana | -7.28% |
+| 3 | Indice dollaro Fed (broad) | 2.40% | | Bitcoin | -6.29% |
+| 4 | USD/JPY | 1.96% | | Petrolio Brent | -5.30% |
+| 5 | EUR/USD | 0.18% | | S&P 500 | -4.59% |
+| 6 | FTSE MIB | 0.00% | | Dow Jones | -3.48% |
 
 ## Outlier 1m
 
 | # | Migliori | % | | Peggiori | % |
 |--:|---|--:|---|---|--:|
-| 1 | VIX (volatilita) | 34.79% | | Bitcoin | -21.19% |
-| 2 | Gas naturale | 11.96% | | Solana | -17.41% |
-| 3 | Petrolio Brent | 8.45% | | Ethereum | -14.11% |
+| 1 | VIX (volatilita) | 34.79% | | Bitcoin | -24.12% |
+| 2 | Gas naturale | 11.96% | | Solana | -22.70% |
+| 3 | Petrolio Brent | 8.45% | | Ethereum | -16.79% |
 | 4 | US 5Y Treasury Yield | 2.36% | | Dow Jones | -6.65% |
 | 5 | USD/JPY | 1.50% | | Nasdaq Composite | -6.59% |
 | 6 | US 10Y Treasury Yield | 1.02% | | S&P 500 | -6.05% |
@@ -54,11 +54,11 @@ Finestra: `2026-06-27T12:45:09.844913+00:00` -> `2026-12-13T20:59:53+00:00` (618
 | Coppia | Corr. 20g | A | B | Divergenza |
 |---|--:|--:|--:|--:|
 | S&P 500 vs VIX (volatilita) | -0.238 | -6.05% | 34.79% | **-40.84 pp** |
-| S&P 500 vs Bitcoin | 0.052 | -6.05% | -21.19% | **15.14 pp** |
+| S&P 500 vs Bitcoin | -0.042 | -6.05% | -24.12% | **18.07 pp** |
 | Petrolio WTI vs Petrolio Brent | 0.772 | -2.67% | 8.45% | **-11.12 pp** |
-| S&P 500 vs Oro (spot) | 0.051 | -6.05% | 0.00% | **-6.05 pp** |
-| EUR/USD vs Indice dollaro DXY | -0.077 | -2.36% | 0.00% | **-2.36 pp** |
-| US 10Y Treasury Yield vs Oro (spot) | 0.049 | 1.02% | 0.00% | **1.02 pp** |
+| S&P 500 vs Oro (spot) | 0.016 | -6.05% | 0.00% | **-6.05 pp** |
+| EUR/USD vs Indice dollaro DXY | -0.026 | -2.36% | 0.00% | **-2.36 pp** |
+| US 10Y Treasury Yield vs Oro (spot) | 0.004 | 1.02% | 0.00% | **1.02 pp** |
 | S&P 500 vs Nasdaq Composite | 0.657 | -6.05% | -6.59% | **0.54 pp** |
 | Oro (spot) vs Argento (spot) | 0.876 | 0.00% | 0.00% | **0.00 pp** |
 
@@ -90,9 +90,9 @@ Curva USA: 10Y-2Y **15.0 bp**, 30Y-10Y **37.0 bp**, invertita: **no**
 | Petrolio Brent | 101.3600 | 8.45% | 140.13% | -29.82% |
 | Petrolio WTI | 84.2100 | -2.67% | 94.87% | -23.77% |
 | Gas naturale | 3.0900 | 11.96% | 94.28% | -19.84% |
-| Bitcoin | 47 969.1067 | -21.19% | 80.56% | -49.97% |
-| Solana | 57.9940 | -17.41% | 70.97% | -53.65% |
-| Ethereum | 1 478.5731 | -14.11% | 68.69% | -51.89% |
+| Bitcoin | 46 827.5505 | -24.12% | 80.02% | -49.97% |
+| Solana | 57.1914 | -22.70% | 67.70% | -53.65% |
+| Ethereum | 1 461.5612 | -16.79% | 66.77% | -51.89% |
 | S&P 500 | 7 066.1700 | -6.05% | 28.55% | -11.62% |
 | Nasdaq Composite | 23 587.9600 | -6.59% | 23.87% | -15.45% |
 | US 5Y Treasury Yield | 4.7800 | 2.36% | 22.50% | -9.82% |
