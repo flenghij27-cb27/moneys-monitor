@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "collected_at_utc": "2026-12-17T01:52:23+00:00",
+  "collected_at_utc": "2026-12-17T12:32:13+00:00",
   "prices": {
     "^GSPC": {
       "label": "S&P 500",
@@ -43,18 +43,18 @@
       "asset_class": "equity",
       "ok": true,
       "source": "fred",
-      "price": 23106.43,
+      "price": 23448.5,
       "currency": "PCT",
-      "market_date": "2026-12-15",
+      "market_date": "2026-12-16",
       "stale": true,
       "ts": null,
-      "prev_close": 23308.75,
+      "prev_close": 23106.43,
       "prev_close_source": "daily_series",
-      "chg_1d_pct": -0.868,
-      "chg_5d_pct": -3.828,
-      "chg_1m_pct": -8.075,
-      "chg_3m_pct": -12.536,
-      "vol20_ann_pct": 37.8
+      "chg_1d_pct": 1.48,
+      "chg_5d_pct": -2.555,
+      "chg_1m_pct": -4.33,
+      "chg_3m_pct": -11.59,
+      "vol20_ann_pct": 38.25
     },
     "^RUT": {
       "label": "Russell 2000",
@@ -269,54 +269,54 @@
       "asset_class": "crypto",
       "ok": true,
       "source": "coingecko",
-      "price": 44867.7416796703,
+      "price": 45754.357787855624,
       "currency": "USD",
       "market_date": "2026-12-17",
       "stale": false,
-      "ts": 1797472270,
+      "ts": 1797510640,
       "prev_close": 44252.25124,
       "prev_close_source": "daily_series",
-      "chg_1d_pct": 1.391,
-      "chg_5d_pct": -5.767,
-      "chg_1m_pct": -25.851,
-      "chg_3m_pct": -44.964,
-      "vol20_ann_pct": 80.83
+      "chg_1d_pct": 3.394,
+      "chg_5d_pct": -3.905,
+      "chg_1m_pct": -24.386,
+      "chg_3m_pct": -43.876,
+      "vol20_ann_pct": 82.22
     },
     "ETH-USD": {
       "label": "Ethereum",
       "asset_class": "crypto",
       "ok": true,
       "source": "coingecko",
-      "price": 1388.126147599777,
+      "price": 1440.821492512021,
       "currency": "USD",
       "market_date": "2026-12-17",
       "stale": false,
-      "ts": 1797472270,
+      "ts": 1797510650,
       "prev_close": 1379.326577,
       "prev_close_source": "daily_series",
-      "chg_1d_pct": 0.638,
-      "chg_5d_pct": -4.794,
-      "chg_1m_pct": -17.761,
-      "chg_3m_pct": -42.653,
-      "vol20_ann_pct": 66.87
+      "chg_1d_pct": 4.458,
+      "chg_5d_pct": -1.18,
+      "chg_1m_pct": -14.639,
+      "chg_3m_pct": -40.476,
+      "vol20_ann_pct": 70.44
     },
     "SOL-USD": {
       "label": "Solana",
       "asset_class": "crypto",
       "ok": true,
       "source": "coingecko",
-      "price": 55.012793054734715,
+      "price": 57.00449018175279,
       "currency": "USD",
       "market_date": "2026-12-17",
       "stale": false,
-      "ts": 1797472260,
+      "ts": 1797510660,
       "prev_close": 54.844095,
       "prev_close_source": "daily_series",
-      "chg_1d_pct": 0.308,
-      "chg_5d_pct": -3.646,
-      "chg_1m_pct": -22.485,
-      "chg_3m_pct": -47.264,
-      "vol20_ann_pct": 75.04
+      "chg_1d_pct": 3.939,
+      "chg_5d_pct": -0.157,
+      "chg_1m_pct": -19.679,
+      "chg_3m_pct": -45.354,
+      "vol20_ann_pct": 77.92
     },
     "GC=F": {
       "label": "Oro (spot)",
@@ -662,7 +662,7 @@
     }
   },
   "_meta": {
-    "elapsed_s": 33.5,
+    "elapsed_s": 30.8,
     "tickers_ok": 31,
     "tickers_total": 36,
     "carry_forward": 14,
@@ -694,6 +694,11 @@
   },
   "news": {
     "CNBC Business": [
+      {
+        "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+        "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+        "pub_date": "Thu, 17 Dec 2026 12:00:01 GMT"
+      },
       {
         "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
         "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
@@ -748,14 +753,49 @@
         "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
         "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
         "pub_date": "Tue, 15 Dec 2026 15:45:20 GMT"
-      },
-      {
-        "title": "Boeing to cut more than 800 workers in Washington state",
-        "link": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
-        "pub_date": "Mon, 14 Dec 2026 19:25:52 GMT"
       }
     ],
     "MarketWatch": [
+      {
+        "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+        "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+        "pub_date": "Thu, 17 Dec 2026 12:17:00 GMT"
+      },
+      {
+        "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+        "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+        "pub_date": "Thu, 17 Dec 2026 12:15:00 GMT"
+      },
+      {
+        "title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
+        "link": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
+        "pub_date": "Thu, 17 Dec 2026 12:15:00 GMT"
+      },
+      {
+        "title": "Moderna’s stock soars as cancer vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+        "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+        "pub_date": "Thu, 17 Dec 2026 12:11:00 GMT"
+      },
+      {
+        "title": "Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first",
+        "link": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories",
+        "pub_date": "Thu, 17 Dec 2026 11:26:00 GMT"
+      },
+      {
+        "title": "Bond investors aren’t getting paid enough for deficit risks and the AI debt market is ‘shaky,’ warns the founder of a $21 billion hedge fund",
+        "link": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
+        "pub_date": "Thu, 17 Dec 2026 11:26:00 GMT"
+      },
+      {
+        "title": "‘I can afford it’: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?",
+        "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+        "pub_date": "Thu, 17 Dec 2026 10:15:00 GMT"
+      },
+      {
+        "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+        "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+        "pub_date": "Thu, 17 Dec 2026 09:51:00 GMT"
+      },
       {
         "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
         "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
@@ -765,98 +805,58 @@
         "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
         "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
         "pub_date": "Thu, 17 Dec 2026 01:16:00 GMT"
-      },
-      {
-        "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-        "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-        "pub_date": "Thu, 17 Dec 2026 01:15:00 GMT"
-      },
-      {
-        "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
-        "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
-        "pub_date": "Wed, 16 Dec 2026 23:27:00 GMT"
-      },
-      {
-        "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-        "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
-        "pub_date": "Wed, 16 Dec 2026 22:48:00 GMT"
-      },
-      {
-        "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
-        "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-        "pub_date": "Wed, 16 Dec 2026 22:46:00 GMT"
-      },
-      {
-        "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
-        "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
-        "pub_date": "Wed, 16 Dec 2026 21:54:00 GMT"
-      },
-      {
-        "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-        "link": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
-        "pub_date": "Wed, 16 Dec 2026 21:41:00 GMT"
-      },
-      {
-        "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
-        "link": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
-        "pub_date": "Wed, 16 Dec 2026 21:13:00 GMT"
-      },
-      {
-        "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-        "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-        "pub_date": "Wed, 16 Dec 2026 21:00:00 GMT"
       }
     ],
     "Investing.com": [
       {
-        "title": "Stocks rally ahead on cues from Wall Street, central banks loom",
-        "link": "https://www.investing.com/news/economy-news/stocks-rally-ahead-on-cues-from-wall-street-central-banks-loom-5091426",
-        "pub_date": "2026-12-17 01:42:31"
+        "title": "Why is Coinbase stock rallying today?",
+        "link": "https://www.investing.com/news/stock-market-news/why-is-coinbase-stock-rallying-today-93CH-5092396",
+        "pub_date": "2026-12-17 12:25:19"
       },
       {
-        "title": "TSMC confirms new $22.6 billion factory in Texas",
-        "link": "https://www.investing.com/news/stock-market-news/tsmc-confirms-new-226-billion-factory-in-texas-5091302",
-        "pub_date": "2026-12-17 01:42:18"
+        "title": "Bank of England holds rates steady at 4% in narrow vote",
+        "link": "https://www.investing.com/news/economy-news/bank-of-england-narrowly-votes-to-leave-interest-rates-unchanged-5092308",
+        "pub_date": "2026-12-17 12:24:46"
       },
       {
-        "title": "Australia’s opposition plans to summon Woolworths executives over cyberattack",
-        "link": "https://www.investing.com/news/stock-market-news/australias-opposition-plans-to-summon-woolworths-executives-over-cyberattack-5091427",
-        "pub_date": "2026-12-17 01:37:05"
+        "title": "General Mills sticks to annual forecasts, expects profit at lower end from high costs",
+        "link": "https://www.investing.com/news/stock-market-news/general-mills-beats-secondquarter-profit-estimates-5092342",
+        "pub_date": "2026-12-17 12:24:36"
       },
       {
-        "title": "Brazilian director’s death at 30 puts mpox outbreak in spotlight",
-        "link": "https://www.investing.com/news/stock-market-news/brazilian-directors-death-at-30-puts-mpox-outbreak-in-spotlight-5090909",
-        "pub_date": "2026-12-17 01:36:38"
+        "title": "Bank of England wrong-foots investors by holding rates but could move in February",
+        "link": "https://www.investing.com/news/economy-news/bank-of-england-wrongfoots-investors-by-holding-rates-but-could-move-in-february-5092380",
+        "pub_date": "2026-12-17 12:24:24"
       },
       {
-        "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
-        "link": "https://www.investing.com/news/stock-market-news/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord-5091367",
-        "pub_date": "2026-12-17 01:36:23"
+        "title": "Why is Strategy stock surging today?",
+        "link": "https://www.investing.com/news/stock-market-news/why-is-strategy-stock-surging-today-93CH-5092395",
+        "pub_date": "2026-12-17 12:23:23"
       },
       {
-        "title": "Delek US Holdings executive sells over $266,000 in common stock",
-        "link": "https://www.investing.com/news/insider-trading-news/delek-us-holdings-executive-sells-over-266000-in-common-stock-93CH-5091418",
-        "pub_date": "2026-12-17 01:31:11"
+        "title": "General Mills Q2 2027 slides: EPS beats but sales miss, outlook reaffirmed",
+        "link": "https://www.investing.com/news/company-news/general-mills-q2-2027-slides-eps-beats-but-sales-miss-outlook-reaffirmed-93CH-5092394",
+        "pub_date": "2026-12-17 12:22:39"
       },
       {
-        "title": "Paysign chief legal officer sells $473,350 in company stock",
-        "link": "https://www.investing.com/news/insider-trading-news/paysign-chief-legal-officer-sells-473350-in-company-stock-93CH-5091417",
-        "pub_date": "2026-12-17 01:31:08"
+        "title": "London’s FTSE 100 extends gains after Bank of England hold rates steady",
+        "link": "https://www.investing.com/news/stock-market-news/londons-ftse-100-attempts-rebound-from-3week-lows-ahead-of-boe--verdict-5091807",
+        "pub_date": "2026-12-17 12:21:36"
       },
       {
-        "title": "Tenet Healthcare director sells $1.43M in stock",
-        "link": "https://www.investing.com/news/insider-trading-news/tenet-healthcare-director-sells-143m-in-stock-93CH-5091416",
-        "pub_date": "2026-12-17 01:30:52"
+        "title": "Huachen AI unit signs $6.75M steel supply deal with Indonesia",
+        "link": "https://www.investing.com/news/company-news/huachen-ai-unit-signs-675m-steel-supply-deal-with-indonesia-93CH-5092392",
+        "pub_date": "2026-12-17 12:20:33"
       },
       {
-        "title": "Paysign CTO Bradley Cunningham sells $134,740 in company stock",
-        "link": "https://www.investing.com/news/insider-trading-news/paysign-cto-bradley-cunningham-sells-134740-in-company-stock-93CH-5091415",
-        "pub_date": "2026-12-17 01:30:51"
+        "title": "Decoy Therapeutics picks nasal spray for coronavirus program",
+        "link": "https://www.investing.com/news/company-news/decoy-therapeutics-picks-nasal-spray-for-coronavirus-program-93CH-5092390",
+        "pub_date": "2026-12-17 12:20:30"
       },
       {
-        "title": "Oil prices rise as Middle East tanker attacks revive supply concerns",
-        "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414",
-        "pub_date": "2026-12-17 01:30:19"
+        "title": "Why is NVIDIA stock surging today?",
+        "link": "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-surging-today-93CH-5092386",
+        "pub_date": "2026-12-17 12:20:09"
       }
     ],
     "Yahoo Finance": [],
@@ -924,19 +924,54 @@
     ],
     "Google News Mkts": [
       {
-        "title": "10-year Treasury yield rises as investors weigh retail sales data, stock market moves - CNBC",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HQ1hySlM3c2xEbWhTbU1faTQ4ZVJqdnFZUmNpZWV1M2s5dVFPV0hsTzdqcGxPbFViSmFuWlVtUjA5cVZlbTM2czBLU1U4NV93UXdqZGhfUjV5QzVLTlUyb01yUVltbnJwNWNKWFR4WdIBdEFVX3lxTFAxelNaLUVUNzlXYUs2QVpNTlRCLVRNRHd6QXlWNENrWk10bkJrS2lYem0zWXQ1TGNTOGlQUS0wazUzZ2dlSVBodFJrVjcxZXBpanl3c01JQmdVVXhlVjJvRWJQN0ZLc0JNUjEzbG40NnRXYzhZ?oc=5",
-        "pub_date": "Wed, 16 Dec 2026 07:34:44 GMT"
+        "title": "U.S. Treasury Yields Steady - WSJ",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXdabV9fcWZYV1ViekY4b0JzU0NobGVkSVNSNEJWTG5EX0RUaEo2ZFFQcHFVNmh3NDYweFJEUUY0T28wTlNTXzhQLXRDa2dsSGNNYWlJUG1WNlVQbnF6NnVjT3k2UTNQcVd2enZsYnpHbzVSOTVranBiODdOa2IwWVI0YzFQcnlUakNwcVFMTDVUVEpLN1VjejlVM0Zrczk0ODRFTVY0QUZJOGlkUGc?oc=5",
+        "pub_date": "Thu, 17 Dec 2026 04:16:29 GMT"
       },
       {
-        "title": "Treasury Rates Today: December 15, 2026 - Forbes",
+        "title": "Japan’s 20-Year Bond Sale Demand Weaker Than 12-Month Average - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVGkxa2VkLVdYOXloY1lINmRDQ3p3VVJvSmJiUDhUSWc2YWlqUEdvUXllSmxGaUppcUlsNElSNWprMHFCUzJOWjB3eEpyMGVET1JWRW94cThUUkNkLTlFZXQtNmttTjRQY0pEUHl3RFlLdGlBX2tyMGpXcXJLVm1zb1hjaEpndFo4eVJaSFJtWmlEOWN4SkpteDlVSXlXOEliWGdva2xPUHVrQ1E1UWxKMUh3?oc=5",
+        "pub_date": "Thu, 17 Dec 2026 03:55:00 GMT"
+      },
+      {
+        "title": "Treasury Rates Today: December 16, 2026 - Forbes",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yck9yOUFWR0FpdE9oMU00NGZWMVVrb25MOWxBWmRuU3Ztc1FvdGJZZlBMXzZwUnpPQVp5Mlg4UzFwX2VZTG00SUFUa3p0VVoxRFZOY2M3V2N3R1ZlLXhCdVVpWHNKd2s?oc=5",
-        "pub_date": "Wed, 16 Dec 2026 19:09:10 GMT"
+        "pub_date": "Thu, 17 Dec 2026 03:18:26 GMT"
       },
       {
-        "title": "After Six Years of Bond Losses, 5% Yields Lure Wall Street Back - Bloomberg",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHJUamVjbU85ZDZRSHhoeXo3VTFLdWZrMHBvdkV1WWFsTHRwMEZFY3JzVndsNjdUNUFlQXJ1c0l0NFRaMGJtMGVuWnFjR3d2SDN4bjdPNmlGRlI1M2RZVE9IZXBwc09wUFN0OVV2VGhpbWlQY2haaE5CSkFPTFVEXzBZQzd2bmpiRVZOY3VrZFd1U3EwMGxOUUlQQk5ZQ0xYU3FHZlJkZkdvb3hwWURrXzVR?oc=5",
-        "pub_date": "Wed, 16 Dec 2026 12:00:00 GMT"
+        "title": "US stocks jump with tech; US yields, dollar also rise - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
+        "pub_date": "Wed, 16 Dec 2026 22:53:11 GMT"
+      },
+      {
+        "title": "European stock market open: Stocks rally as risk sentiment picks up ahead of the BOE and ECB - investingLive",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdktwanNQYUk5WkxCTXc4UlIyNUIzY2tzdTNhdWxjaW9paTctaUtnbTBTYXI4SkhLZzF4LTQ3MkJscnJtZlU2UnNDY1JkbVhGdVpoVlBFeDYyOWh6ZGFJSXl4bEk1eEpBTm8xd1d2X1VFZEVfbXhuV2o4TzNDaUxVV0NQLWhsWjhUSHNXY1JnUXhvdE8wSlJrYlhqWEJqYjh2Tm1vUnRFaWF1QzZpYlN5aXRFOTZObVFxRGNERmt1MU80djg?oc=5",
+        "pub_date": "Thu, 17 Dec 2026 08:49:18 GMT"
+      },
+      {
+        "title": "Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions -- Update - marketscreener.com",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUC1jcE1FS1VkOFJ0clRFRjhyT1J2UkoxWmVDREhHRFhiT2t3bjJjUXBYVDF6XzB5aUg3ZjhaNkFjMkJPeDk1VzVQLUJ5aTRkYThmNlVDbk1oWFFWZ251VE1YaEdKOGVNODFEYS0tZ2NvbmgxQWN0ZXd5SmlwbXlPRk91V1pOS0tPM3NaeUswY0JPdjBtajN3R2t6X1gxN3dPMWlVdXpydnhNTTM3aXNOUzlPcWhlM2ZWMUoyUV9rZG51UW1O?oc=5",
+        "pub_date": "Thu, 17 Dec 2026 09:54:15 GMT"
+      },
+      {
+        "title": "Fidelity Freedom 2025 Fund Q3 2026 Commentary (FFTWX) - Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVnY5bHlqX2NkaTYzSHRrUnh3WkxBRnNtY3I5aHdBZ2ZHS1QwNE9QS1JGektfSkNHeHNPSjZyRkNaRlhZRXVCcXlrM2FPNWJoRTl1cFNYQTNEVW43VHpkQndjcG1xbmtITE1ncm5aVS1YeVdvUUYzejhkQ08zMS1teWx1Y24tZ2dLSXRKSnc1NA?oc=5",
+        "pub_date": "Thu, 17 Dec 2026 02:15:00 GMT"
+      },
+      {
+        "title": "Markets Price In Two ECB Rate Hikes by March, Easing After Summer - Global Banking & Finance Review",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeFI0eG53TkFzYzNwQjBuLXQyUm1VdGdBc0xUR19TV1RhZTByMDBpVkstOHV1b1hRTkdHcXVCbW5EN2Rxem9wcjJoT0I2akNWM1pSWElNLVZrSGo0dWs0di1RRFlhVjI4Tm1vaVBkc3VaZHowQVp2SVV5N3BQUmIxMVR2c2ZFRzYzRHdNbE96dzc2QQ?oc=5",
+        "pub_date": "Thu, 17 Dec 2026 10:56:57 GMT"
+      },
+      {
+        "title": "After Six Years of Bond Losses, 5% Yields Lure Wall Street Back - Advisor Perspectives",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjlyUEpOQTItdU1TbUlKRi03LWt3dlEwVVhDVHRNckI4VlhSVmxJZ29xY25XY2Jrb0M0MXpEdXUzWklxaFJpQmFvTng5S1RmSmk4bER6OEhxamU0bHFJVFhoQmROMnRVUjhTanBFSjVQcUd3WXA1ZHNKdGh4X3JUNHg4anZfd0dfcEM2VUtuQkZnYlJpZVV5ZkJKY1ktX2ZGVjdNaW5tb0MzOVZpaWhUT09BOWtvQkxXS1Rv?oc=5",
+        "pub_date": "Wed, 16 Dec 2026 14:40:25 GMT"
+      },
+      {
+        "title": "Six-Year Bear Market in US Treasuries Reversing? Wall Street Bets 5% Yields Are a Buying Opportunity as Bond Fund Inflows Head Toward $700 Billion - BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lbnN4cXhFdzYtN1NlQnV6SzBXWGFGbzRGanpZenIyNlFMSGlvRm1LS0FYOUR1UGdxejVBZHdSVUlob09aWDYtUHM5SzFfOGpPNDV6dEUzY0ZPMGZLdlhHWUw1dlhZTTBfV1lWakY3Z1NXZVpaWmc?oc=5",
+        "pub_date": "Thu, 17 Dec 2026 03:39:42 GMT"
       },
       {
         "title": "This Vanguard Bond ETF Yields Over 4.5% but Its Total Return Is Just 1.18% This Year - 24/7 Wall St.",
@@ -944,44 +979,9 @@
         "pub_date": "Wed, 16 Dec 2026 15:47:00 GMT"
       },
       {
-        "title": "Bond Yields Rise, Dimming Prospects for Tech Stocks - WSJ",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTzlhNUVUb0plYWVROVd2YnBEN2t4dnVBTjNENTRMdExwQ0J2ZWhXYXoweE1CM2FTeUN0QVVJd29yeTFCZDhveWNVb0s5cDVCQW1uVGxCd1owTUdjTjlsMTBsUEgwWG5ISDc5X1kxQklWZEFUdUJ1V083VGNFM2NGUjVzUU1XeFJmS1ZVRTRjNDZzNUg2TzQ3RjBsUlJMZnNicUIyZDYzV2lhWUM4U0IzQk85bw?oc=5",
-        "pub_date": "Wed, 16 Dec 2026 14:03:36 GMT"
-      },
-      {
-        "title": "Bond Traders Bet on December Rally Slashing 10-Year Yields - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd3lTVGhjZmk4TllVR3NvU1otdTlaemhfYzkxaVFuWF9Gc2RoR2NqNGtYQVdqVllqVzcxQUxGbUkwY0wwdV9zcmlfWl9TMXc5dEFxdkp0VVpQN0JxcUl5T0V3enNsQlJhMzBFa3FuSnozbUMxbVdHS2RZVmRBRGp5R1I0cTY?oc=5",
-        "pub_date": "Wed, 16 Dec 2026 16:22:45 GMT"
-      },
-      {
-        "title": "US Bond market today: Factors that keep 10-year Treasury yield, 2-year note up ahead of Christmas holidays - The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORjZFelFsaVdxMXFhWTB5U2xTVzhPR0YwbHlrQXJIWVlUM3J5eW93TkNkVEVtTGtFQURqMmxPUE9COHpEMnZLVkI2ME9aRHFJN3A2djFBNGZURVJyNzJKUVFrUlFLNUdNcWY1SXBQbDRDZHFOSVJ3V1lXdEN2WUFIdGF5a3lGVnVjYWpLZlJ4Wk8zeThJcEwwMnBjQVVVZDloQmNpQ19Ub0QxSUNWNjZWdDRxQlpuNmYydkJraVZqMEVoaFdOZWRHNlpveEIxTFZCOGUza3A0UEx6b2wxM3dMY2FjdWJ6VDFEZ1ZtQWJSSWR5OEZsY3VyeTV5T3VZZTk0Z0sw0gGIAkFVX3lxTE04cE1TSEs3NlBwV1R6LWpSa3J4LTNTcUQ2dUhXY29meS1TTGt1ZFV3NERsLVZSZzNLS3IxQ3BFVnNDNnVlVnZDaVVsdmFyN21aUExBbUJENEhhZkFpSzFtZ2F4TDZESDRpSTZtbFY2OGd2R1ZSMnR3NHBUbmJKUVZZSlNnS2J2akNMVlo4Q0ZsTHBjZ0dxNlpTallETGNjTVU2TmpWWlBab1dhZmtnQWh2cVZXN3VHQVNOekRpb2ZFS1NOc1B6OFFNTmN1cFlZRkgwQkZJaWhnMjVFNUpBYmpfc1Y5M3ZpQk5wUjR3OEhwaVlWR1dZNDFGMnNsdWR6aDNpS3FWVWd6WA?oc=5",
-        "pub_date": "Wed, 16 Dec 2026 23:22:46 GMT"
-      },
-      {
-        "title": "Funding the Future: Why AI Could Keep Bond Yields Higher in 2027 - Investing.com",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV0t5dGZLZWhwVXFPZHR2NkhNblpVODFpeUZtZTQ0NGRJMHdnYnNLWXNHNkl6cGZCNzJISEt3SXJPUlFTT2trYjVQQ2hqSTdRZlllN1FNYXhOaFo5OWk0Mm93RDhLN3RWVi1MMzNyX2c2OGdkVWhfVFJ0aDNMQXVXRVFGd3BOTWo2aTYwMUJZN2NuWkJsX0RVQ2tNRmZlVFp0NTM2T0hQTnVLWlUt?oc=5",
-        "pub_date": "Wed, 16 Dec 2026 18:00:59 GMT"
-      },
-      {
-        "title": "US stocks jump with tech; US yields, dollar also rise - marketscreener.com",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTWduUnUyanZOYzRjRWxkSWxmZzlUTjFmSDN6WFZMcWY0MEZCMVN6UC0wdU02d0FVSHhCOWZFa29LMzI5RFh2a21ac3daVnpPeEs1WWNZaU8zcmdXQk43a0d1dWh2a1dmUm4xQ2xxYWFiTDI3U0JtY1JfVUs0REtQTXNpRW41b1JLYTNDRm12UER6engyeXA1OXA3YnQyUEpXWU5MX29zdw?oc=5",
-        "pub_date": "Wed, 16 Dec 2026 22:52:49 GMT"
-      },
-      {
-        "title": "The Long Bond Is About to Make a Comeback - Bloomberg",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLURvWW12Tlg1WDZVdnNEajB4SDUyMXpYdUtnQ20yNXgwVEFsdG5iaXp4SzhlQnQ2QXFFVURlMVZycU9ibExFZ1BZbTVQSUlVNG14T20tZzJtNW8tWWpjM3JoMnVtcXlXWjlrUDhPQXZtZ205VU5NUEJFRmRFdU1RajhTU0NwNGhuWVRCR25KNkJHWXRhNXlFYnV5U3Y1MzVWUnRMWjNYbVRoMEZOQTIwQmFuVmg?oc=5",
-        "pub_date": "Wed, 16 Dec 2026 16:49:28 GMT"
-      },
-      {
-        "title": "Canadian yields rise amid elevated Fed rate hike odds, move into stocks - Investing.com",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbC1URElCWU9KU3o5eFVSenlDckxDZ0hJaWhvdUxfWGRIU3NOc1pZT1plTmdnellPWXowVk00RlBtOXhieFlfNjcyN3dZbUFlRzFQWTVXbGh2aTJvNHQ2T1pvbkJuN0tidmtSR3VPNjBob1RELUdqTHBIVWZXOE5vdjBQb09ubklwclFsQVUtc3NqS0hDMm9EYzNNM1NxenNEYUpuSE1xeUVaVXdKVVV4a3B2bVgxaGZYYVB1VVFVYWN4YkpFRHc?oc=5",
-        "pub_date": "Wed, 16 Dec 2026 19:41:47 GMT"
-      },
-      {
-        "title": "Euro zone bond yields fall on slowing growth momentum before ECB decision - marketscreener.com",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcFNHc0NNSUlTZ1Z4TUd6LWF5bDhuZU9MUm1fck5hRDJhdnZWdEx6YWRtb3ZfX01DalZfcll0TjRieURUNG4yNG1NRWFfVE4zQkVwOGxTMEJfYTY0LS1PLU5PekJWSjNveVViUm1iS3NQYnEyZS1pMWpwSTBKbXNnVS04SXdwR09qaUQxSkxidkhVQVpwZ0NKOG1vTWdZY01jOHgtOFBZb0UxVzdEa0tOMFZzcU5Na25tSE5CeTVGSFlTdWR0?oc=5",
-        "pub_date": "Wed, 16 Dec 2026 11:09:22 GMT"
+        "title": "US stocks inch higher with tech, longer-dated US Treasury yields up - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa2doTEtQcTNoLV9Yc0VNQUpjQmp1QndMOC1NZmt5TjZfbDZBYlBwSHVMbVVYRl8ya3IyRnRoX3lzTVZ5dW5WS1c1dW5EeXU3V2NpUk85REdMS01rLVc3cVJITkxBV1gxOU11SkIyRG1TZ2ZtcHhKM0NudnM0cTNSdXUzVDY0YV84SjYtdmNpVFczLVdlZW1TdlBLcVlwdVNhS2NmSFBQSlc?oc=5",
+        "pub_date": "Wed, 16 Dec 2026 17:46:27 GMT"
       }
     ]
   }
