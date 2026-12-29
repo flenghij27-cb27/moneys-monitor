@@ -1,7 +1,7 @@
 # Moneys Monitor - Report di mercato
 
-Generato: `2026-12-29T00:29:25+00:00`  
-Finestra: `2026-06-27T12:45:09.844913+00:00` -> `2026-12-29T00:28:54+00:00` (660 snapshot, 31 asset)
+Generato: `2026-12-29T03:54:22+00:00`  
+Finestra: `2026-06-27T12:45:09.844913+00:00` -> `2026-12-29T03:53:49+00:00` (661 snapshot, 31 asset)
 
 > Le change_pct salvate nello schema v1 sono errate (prev_close congelato). Questo report le ignora e ricalcola tutto dalla serie osservata.
 
@@ -10,11 +10,11 @@ Finestra: `2026-06-27T12:45:09.844913+00:00` -> `2026-12-29T00:28:54+00:00` (660
 
 | Orizzonte | Risk-on medio | Risk-off medio | Spread |
 |---|---:|---:|---:|
-| 1d | 0.54% | 0.00% | **0.54 pp** |
-| 1w | 0.81% | 0.00% | **0.81 pp** |
-| 1m | 2.90% | 0.00% | **2.90 pp** |
-| 3m | -12.33% | 0.00% | **-12.33 pp** |
-| 6m | -11.36% | -0.76% | **-10.60 pp** |
+| 1d | 0.71% | 0.00% | **0.71 pp** |
+| 1w | 0.98% | 0.00% | **0.98 pp** |
+| 1m | 3.07% | 0.00% | **3.07 pp** |
+| 3m | -12.22% | 0.00% | **-12.22 pp** |
+| 6m | -11.25% | -0.76% | **-10.49 pp** |
 
 ## Outlier 1d
 
@@ -22,10 +22,10 @@ Finestra: `2026-06-27T12:45:09.844913+00:00` -> `2026-12-29T00:28:54+00:00` (660
 |--:|---|--:|---|---|--:|
 | 1 | Petrolio Brent | 11.66% | | Gas naturale | -17.93% |
 | 2 | Petrolio WTI | 11.46% | | VIX (volatilita) | -5.48% |
-| 3 | Ethereum | 2.06% | | Indice dollaro Fed (broad) | -0.40% |
-| 4 | Solana | 1.40% | | EUR/USD | -0.17% |
-| 5 | S&P 500 | 0.71% | | Dow Jones | -0.11% |
-| 6 | Bitcoin | 0.64% | | FTSE MIB | 0.00% |
+| 3 | Ethereum | 2.74% | | Indice dollaro Fed (broad) | -0.40% |
+| 4 | Solana | 2.09% | | EUR/USD | -0.17% |
+| 5 | Bitcoin | 0.97% | | Dow Jones | -0.11% |
+| 6 | S&P 500 | 0.71% | | FTSE MIB | 0.00% |
 
 ## Outlier 1w
 
@@ -35,17 +35,17 @@ Finestra: `2026-06-27T12:45:09.844913+00:00` -> `2026-12-29T00:28:54+00:00` (660
 | 2 | Nasdaq Composite | 3.14% | | Gas naturale | -12.90% |
 | 3 | US 10Y Treasury Yield | 2.86% | | Petrolio WTI | -3.23% |
 | 4 | US 5Y Treasury Yield | 2.75% | | GBP/USD | -2.31% |
-| 5 | US 30Y Treasury Yield | 2.45% | | Solana | -0.78% |
-| 6 | USD/JPY | 1.93% | | EUR/USD | -0.25% |
+| 5 | US 30Y Treasury Yield | 2.45% | | EUR/USD | -0.25% |
+| 6 | Ethereum | 2.39% | | Solana | -0.10% |
 
 ## Outlier 1m
 
 | # | Migliori | % | | Peggiori | % |
 |--:|---|--:|---|---|--:|
-| 1 | Ethereum | 10.56% | | VIX (volatilita) | -43.78% |
+| 1 | Ethereum | 11.29% | | VIX (volatilita) | -43.78% |
 | 2 | S&P 500 | 7.53% | | GBP/USD | -6.21% |
 | 3 | Nasdaq Composite | 6.12% | | Gas naturale | -3.95% |
-| 4 | Bitcoin | 4.55% | | EUR/USD | -2.72% |
+| 4 | Bitcoin | 4.89% | | EUR/USD | -2.72% |
 | 5 | US 30Y Treasury Yield | 2.65% | | Petrolio Brent | -1.42% |
 | 6 | US 5Y Treasury Yield | 2.53% | | Petrolio WTI | -0.48% |
 
@@ -55,8 +55,8 @@ Finestra: `2026-06-27T12:45:09.844913+00:00` -> `2026-12-29T00:28:54+00:00` (660
 |---|--:|--:|--:|--:|
 | S&P 500 vs VIX (volatilita) | -0.023 | 7.53% | -43.78% | **51.31 pp** |
 | S&P 500 vs Oro (spot) | -0.028 | 7.53% | 0.00% | **7.53 pp** |
-| S&P 500 vs Bitcoin | 0.159 | 7.53% | 4.55% | **2.98 pp** |
 | EUR/USD vs Indice dollaro DXY | 0.036 | -2.72% | 0.00% | **-2.72 pp** |
+| S&P 500 vs Bitcoin | 0.160 | 7.53% | 4.89% | **2.64 pp** |
 | US 10Y Treasury Yield vs Oro (spot) | 0.051 | 2.44% | 0.00% | **2.44 pp** |
 | S&P 500 vs Nasdaq Composite | 0.161 | 7.53% | 6.12% | **1.41 pp** |
 | Petrolio WTI vs Petrolio Brent | 0.795 | -0.48% | -1.42% | **0.94 pp** |
@@ -90,9 +90,9 @@ Curva USA: 10Y-2Y **19.0 bp**, 30Y-10Y **39.0 bp**, invertita: **no**
 | Petrolio Brent | 93.0500 | -1.42% | 160.42% | -36.29% |
 | Gas naturale | 2.7000 | -3.95% | 117.57% | -19.84% |
 | Petrolio WTI | 86.6400 | -0.48% | 107.31% | -27.95% |
-| Ethereum | 1 571.7840 | 10.56% | 65.88% | -52.72% |
-| Bitcoin | 48 944.8010 | 4.55% | 53.31% | -50.82% |
-| Solana | 59.7993 | 0.22% | 49.80% | -56.10% |
+| Ethereum | 1 582.1992 | 11.29% | 66.16% | -52.72% |
+| Bitcoin | 49 104.0588 | 4.89% | 53.38% | -50.82% |
+| Solana | 60.2069 | 0.90% | 50.14% | -56.10% |
 | Nasdaq Composite | 25 187.1500 | 6.12% | 26.85% | -16.28% |
 | S&P 500 | 7 430.9300 | 7.53% | 23.01% | -11.84% |
 | US 5Y Treasury Yield | 4.8600 | 2.53% | 18.07% | -9.82% |
