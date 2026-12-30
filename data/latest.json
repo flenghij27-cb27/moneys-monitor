@@ -1,24 +1,24 @@
 {
   "schema": 2,
-  "collected_at_utc": "2026-12-30T02:03:22+00:00",
+  "collected_at_utc": "2026-12-30T13:47:18+00:00",
   "prices": {
     "^GSPC": {
       "label": "S&P 500",
       "asset_class": "equity",
       "ok": true,
       "source": "fred",
-      "price": 7418.97,
+      "price": 7393.4,
       "currency": "PCT",
-      "market_date": "2026-12-28",
+      "market_date": "2026-12-29",
       "stale": true,
       "ts": null,
-      "prev_close": 7430.93,
+      "prev_close": 7418.97,
       "prev_close_source": "daily_series",
-      "chg_1d_pct": -0.161,
-      "chg_5d_pct": 1.611,
-      "chg_1m_pct": 3.288,
-      "chg_3m_pct": -3.283,
-      "vol20_ann_pct": 20.42
+      "chg_1d_pct": -0.345,
+      "chg_5d_pct": 0.602,
+      "chg_1m_pct": 1.314,
+      "chg_3m_pct": -3.374,
+      "vol20_ann_pct": 20.37
     },
     "^DJI": {
       "label": "Dow Jones",
@@ -43,18 +43,18 @@
       "asset_class": "equity",
       "ok": true,
       "source": "fred",
-      "price": 25090.63,
+      "price": 24936.33,
       "currency": "PCT",
-      "market_date": "2026-12-28",
+      "market_date": "2026-12-29",
       "stale": true,
       "ts": null,
-      "prev_close": 25187.15,
+      "prev_close": 25090.63,
       "prev_close_source": "daily_series",
-      "chg_1d_pct": -0.383,
-      "chg_5d_pct": 0.813,
-      "chg_1m_pct": 6.38,
-      "chg_3m_pct": -6.37,
-      "vol20_ann_pct": 25.92
+      "chg_1d_pct": -0.615,
+      "chg_5d_pct": -0.324,
+      "chg_1m_pct": 3.344,
+      "chg_3m_pct": -7.166,
+      "vol20_ann_pct": 25.65
     },
     "^RUT": {
       "label": "Russell 2000",
@@ -269,54 +269,54 @@
       "asset_class": "crypto",
       "ok": true,
       "source": "coingecko",
-      "price": 48135.59303744551,
+      "price": 48668.61667078127,
       "currency": "USD",
       "market_date": "2026-12-30",
       "stale": false,
-      "ts": 1798596160,
+      "ts": 1798638360,
       "prev_close": 48988.812189,
       "prev_close_source": "daily_series",
-      "chg_1d_pct": -1.742,
-      "chg_5d_pct": -3.46,
-      "chg_1m_pct": -4.541,
-      "chg_3m_pct": -38.16,
-      "vol20_ann_pct": 42.03
+      "chg_1d_pct": -0.654,
+      "chg_5d_pct": -2.391,
+      "chg_1m_pct": -3.483,
+      "chg_3m_pct": -37.475,
+      "vol20_ann_pct": 42.23
     },
     "ETH-USD": {
       "label": "Ethereum",
       "asset_class": "crypto",
       "ok": true,
       "source": "coingecko",
-      "price": 1539.4054677512993,
+      "price": 1576.5818079527867,
       "currency": "USD",
       "market_date": "2026-12-30",
       "stale": false,
-      "ts": 1798596140,
+      "ts": 1798638380,
       "prev_close": 1573.464116,
       "prev_close_source": "daily_series",
-      "chg_1d_pct": -2.165,
-      "chg_5d_pct": -3.054,
-      "chg_1m_pct": 1.947,
-      "chg_3m_pct": -31.566,
-      "vol20_ann_pct": 45.33
+      "chg_1d_pct": 0.198,
+      "chg_5d_pct": -0.713,
+      "chg_1m_pct": 4.409,
+      "chg_3m_pct": -29.913,
+      "vol20_ann_pct": 46.03
     },
     "SOL-USD": {
       "label": "Solana",
       "asset_class": "crypto",
       "ok": true,
       "source": "coingecko",
-      "price": 59.37340193972493,
+      "price": 60.33002611100856,
       "currency": "USD",
       "market_date": "2026-12-30",
       "stale": false,
-      "ts": 1798596120,
+      "ts": 1798638390,
       "prev_close": 60.044059,
       "prev_close_source": "daily_series",
-      "chg_1d_pct": -1.117,
-      "chg_5d_pct": -3.209,
-      "chg_1m_pct": -4.792,
-      "chg_3m_pct": -37.813,
-      "vol20_ann_pct": 36.88
+      "chg_1d_pct": 0.476,
+      "chg_5d_pct": -1.65,
+      "chg_1m_pct": -3.258,
+      "chg_3m_pct": -36.811,
+      "vol20_ann_pct": 37.31
     },
     "GC=F": {
       "label": "Oro (spot)",
@@ -662,7 +662,7 @@
     }
   },
   "_meta": {
-    "elapsed_s": 30.7,
+    "elapsed_s": 29.1,
     "tickers_ok": 31,
     "tickers_total": 36,
     "carry_forward": 14,
@@ -757,106 +757,106 @@
     ],
     "MarketWatch": [
       {
-        "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-        "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-        "pub_date": "Wed, 30 Dec 2026 01:45:00 GMT"
-      },
-      {
-        "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
-        "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-        "pub_date": "Wed, 30 Dec 2026 01:33:00 GMT"
-      },
-      {
         "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
         "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-        "pub_date": "Wed, 30 Dec 2026 00:00:00 GMT"
+        "pub_date": "Wed, 30 Dec 2026 13:15:00 GMT"
+      },
+      {
+        "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+        "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+        "pub_date": "Wed, 30 Dec 2026 12:30:00 GMT"
       },
       {
         "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
         "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-        "pub_date": "Tue, 29 Dec 2026 23:45:00 GMT"
+        "pub_date": "Wed, 30 Dec 2026 12:15:00 GMT"
+      },
+      {
+        "title": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
+        "link": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
+        "pub_date": "Wed, 30 Dec 2026 12:01:00 GMT"
+      },
+      {
+        "title": "The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.",
+        "link": "https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099?mod=mw_rss_topstories",
+        "pub_date": "Wed, 30 Dec 2026 12:00:00 GMT"
+      },
+      {
+        "title": "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.",
+        "link": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
+        "pub_date": "Wed, 30 Dec 2026 11:47:00 GMT"
       },
       {
         "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
         "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-        "pub_date": "Tue, 29 Dec 2026 23:11:00 GMT"
+        "pub_date": "Wed, 30 Dec 2026 11:27:00 GMT"
       },
       {
-        "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-        "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-        "pub_date": "Tue, 29 Dec 2026 19:33:00 GMT"
+        "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+        "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+        "pub_date": "Wed, 30 Dec 2026 11:15:00 GMT"
       },
       {
-        "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
-        "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
-        "pub_date": "Tue, 29 Dec 2026 18:43:00 GMT"
+        "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+        "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+        "pub_date": "Wed, 30 Dec 2026 10:15:00 GMT"
       },
       {
-        "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-        "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
-        "pub_date": "Tue, 29 Dec 2026 18:05:00 GMT"
-      },
-      {
-        "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
-        "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
-        "pub_date": "Tue, 29 Dec 2026 17:52:00 GMT"
-      },
-      {
-        "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
-        "link": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
-        "pub_date": "Tue, 29 Dec 2026 17:26:00 GMT"
+        "title": "How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years",
+        "link": "https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories",
+        "pub_date": "Wed, 30 Dec 2026 10:03:00 GMT"
       }
     ],
     "Investing.com": [
       {
-        "title": "Trump signals progress in Cuba talks, says Rubio presenting U.S. terms",
-        "link": "https://www.investing.com/news/economy-news/trump-signals-progress-in-cuba-talks-says-rubio-presenting-us-terms-5107005",
-        "pub_date": "2026-12-30 01:47:28"
+        "title": "Kering shares hit after Gucci owner’s CEO calls clients ’crazies’ to ’milk like cows’",
+        "link": "https://www.investing.com/news/stock-market-news/gucci-ceo-regrets-choice-of-words-in-leaked-video-says-remarks-taken-out-of-context-5107121",
+        "pub_date": "2026-12-30 13:24:20"
       },
       {
-        "title": "Ceribell director sells $766,750 in company stock",
-        "link": "https://www.investing.com/news/insider-trading-news/ceribell-director-sells-766750-in-company-stock-93CH-5107004",
-        "pub_date": "2026-12-30 01:45:48"
+        "title": "Gix Internet launches Quailo AI for robot and workforce management",
+        "link": "https://www.investing.com/news/company-news/gix-internet-launches-quailo-ai-for-robot-and-workforce-management-93CH-5107334",
+        "pub_date": "2026-12-30 13:12:31"
       },
       {
-        "title": "For most Cubans, day-to-day survival remains the priority",
-        "link": "https://www.investing.com/news/economy-news/for-most-cubans-daytoday-survival-remains-the-priority-5106348",
-        "pub_date": "2026-12-30 01:42:43"
+        "title": "ChangeNOW Reports 2026 Milestones: Over 2,000 New Partners and an Expanded Business Platform",
+        "link": "https://www.investing.com/news/cryptocurrency-news/changenow-reports-2026-milestones-over-2000-new-partners-and-an-expanded-business-platform-5107331",
+        "pub_date": "2026-12-30 13:09:49"
       },
       {
-        "title": "Iraq’s Kataib Hezbollah reaffirms backing for arms control pact",
-        "link": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-reaffirms-commitment-to-weapons-agreement-with-government-amid-tensions-5106960",
-        "pub_date": "2026-12-30 01:42:26"
+        "title": "Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms",
+        "link": "https://www.investing.com/news/economy-news/dollar-perched-near-22month-high-ahead-of-fed-minutes-5107008",
+        "pub_date": "2026-12-30 13:06:33"
       },
       {
-        "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
-        "link": "https://www.investing.com/news/economy-news/asia-shares-stumble-dollar-steady-ahead-of-fed-minutes-5107001",
-        "pub_date": "2026-12-30 01:36:20"
+        "title": "Aemetis opens RNG fueling station at Keyes, California facility",
+        "link": "https://www.investing.com/news/company-news/aemetis-opens-rng-fueling-station-at-keyes-california-facility-93CH-5107327",
+        "pub_date": "2026-12-30 13:04:44"
       },
       {
-        "title": "Terawulf CEO Paul Prager sells $5.0M in company shares",
-        "link": "https://www.investing.com/news/insider-trading-news/terawulf-ceo-paul-prager-sells-50m-in-company-shares-93CH-5106999",
-        "pub_date": "2026-12-30 01:31:02"
+        "title": "AOMC raises $220M, completes merger and expands Cook Islands assets",
+        "link": "https://www.investing.com/news/company-news/aomc-raises-220m-completes-merger-and-expands-cook-islands-assets-93CH-5107326",
+        "pub_date": "2026-12-30 13:04:42"
       },
       {
-        "title": "Gold holds losses as investors await Fed minutes amid rate-hike concerns",
-        "link": "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998",
-        "pub_date": "2026-12-30 01:21:40"
+        "title": "Magnera adds new director amid Engine Capital cooperation deal",
+        "link": "https://www.investing.com/news/company-news/magnera-adds-new-director-amid-engine-capital-cooperation-deal-93CH-5107325",
+        "pub_date": "2026-12-30 13:04:33"
       },
       {
-        "title": "SBI Holdings buys $2.15 million in Evernorth Holdings stock",
-        "link": "https://www.investing.com/news/insider-trading-news/sbi-holdings-buys-215-million-in-evernorth-holdings-stock-93CH-5106994",
-        "pub_date": "2026-12-30 01:15:54"
+        "title": "Riot Platforms extends $573M facility maturity to February 2027",
+        "link": "https://www.investing.com/news/company-news/riot-platforms-extends-573m-facility-maturity-to-february-2027-93CH-5107324",
+        "pub_date": "2026-12-30 13:04:29"
       },
       {
-        "title": "NextNav CFO sells $26,903 in company stock",
-        "link": "https://www.investing.com/news/insider-trading-news/nextnav-cfo-sells-26903-in-company-stock-93CH-5106992",
-        "pub_date": "2026-12-30 01:15:40"
+        "title": "Freedom Broker initiates Treace Medical stock with Hold, $5 target",
+        "link": "https://www.investing.com/news/analyst-ratings/freedom-broker-initiates-treace-medical-stock-with-hold-5-target-93CH-5107318",
+        "pub_date": "2026-12-30 13:01:04"
       },
       {
-        "title": "NextNav COO Susan Insley sells $31,356 in common stock",
-        "link": "https://www.investing.com/news/insider-trading-news/nextnav-coo-susan-insley-sells-31356-in-common-stock-93CH-5106993",
-        "pub_date": "2026-12-30 01:15:40"
+        "title": "Freedom Broker initiates Shoulder Innovations stock with Buy rating",
+        "link": "https://www.investing.com/news/analyst-ratings/freedom-broker-initiates-shoulder-innovations-stock-with-buy-rating-93CH-5107317",
+        "pub_date": "2026-12-30 13:00:55"
       }
     ],
     "Yahoo Finance": [],
@@ -934,6 +934,21 @@
         "pub_date": "Tue, 29 Dec 2026 21:10:26 GMT"
       },
       {
+        "title": "Former Dallas Fed Pres. Fisher: Higher 10-year bond yields will put damage to the consumer - CNBC",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRUw2eVd0MDlVT0pwX0JsMjNDNkY2djZQT0FWVWl6MnhtTDRhaHZ1emppSThvRHVqVEM0V3hwcXpYNXplOGQ2QXNUSzRDMkJOWWJrZW9YRW8zT2poRzFTVmFPMDlTcWtyM3lUcHp1ZHVOMjJmd1U3ejk5bkNISmpvNnI1ZWRIbjY3Z1ZBSVRNNzF0SGRwX2RFZ1E0WWJGLUoyMU00eHJ6LXRHb21KX29YMzAxR0lxQUtwaThlMy1LQTlZalNJQzBXZlNSdw?oc=5",
+        "pub_date": "Tue, 29 Dec 2026 22:22:00 GMT"
+      },
+      {
+        "title": "Stocks Finish Lower on Tech Weakness and Higher Bond Yields - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDF3c0NObkh5R3lMZnVmMjBsUjBuYkphYUF2TmNXdzhwOTBoQW1zejJzQy1SYUk0bUNOekpNcDNWc0RKc3RETnRYLThfY2JrdVpBV1E3aWI3RFlEellLREN5SkYxOFpUejUzMHZ5MXp1bUFhcVQtcG1QSndXRkYzRVlnMy1fVGZ0WWFNazByd1dvX2VsRUF6M3g4N2pzLW8?oc=5",
+        "pub_date": "Tue, 29 Dec 2026 21:35:51 GMT"
+      },
+      {
+        "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise - The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1dIeTZvekNxbXJZTnJZNU1fODViZEloLU94d0FSMW1vcE9oVzRaMWdjU095WHpUY2lPdWJwdzV5OG55V1JPa3FqVzN4WUZZLWwwVUhWY3A3VzBpYS1iOHp2NVQxZUg5b1o1Mm5KWFl6NXNuVTllMmVPY2NpOUVtWVFSbmZBRW9XQ1l6RDQ5b2JDYWtfaFp6d0hkYkZyaGhodlhBVDRiOC1WTFFYNDFWZ09VdlF0QlRhZ1ZZalE5MFk0ZXhMdHN4Y2E0NFZWdVNUQnAwZEJFRUc5NVZJZ25Ca1BQY0xiUzAwVkFv?oc=5",
+        "pub_date": "Tue, 29 Dec 2026 23:20:08 GMT"
+      },
+      {
         "title": "The Stock Market’s Latest 2026 Surprise Is One Too Many - Barron's",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdkM1X1Fld244WWpOOW1BWU52VVh3VGxpUDFxN3JTdVR6emNiUnB5R1BhOE5DOVJCaVRDLUNTRmRHM3dvVE9hY1JUQnF6UnUwNlc1bi13OTBVeTlIaEh5Y1A3R0oyZFJrWXhkM09LdWVOSnQtc2syM3VhbHdRWU5sTg?oc=5",
         "pub_date": "Tue, 29 Dec 2026 14:55:00 GMT"
@@ -944,34 +959,9 @@
         "pub_date": "Tue, 29 Dec 2026 21:35:51 GMT"
       },
       {
-        "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise - Nasdaq",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRkRWSXJHSHRFZW5lV0NhaVdVUDJrMEJieU1rMkg2QVVMOVl4UURfVXNvT2w2dUl2dzJvRlJoM3AzS3RXWWtVelZJVFM1LUNmaUNkS0Zld2VhVjA2WkhqZFoxc1NhNHRMQzF2YmN3QXptaHdTdlh1X0w4MTZzaFJWQmx5VlVKTllPWEpuckwyYUMyWHR6akotSnNlZjl5ZkRrQl9fVTJNdG1Ud3dxdnpPSGtrelVzNnE0NXVB?oc=5",
-        "pub_date": "Tue, 29 Dec 2026 23:40:00 GMT"
-      },
-      {
-        "title": "Stock Futures Sluggish as Bond Yields Perk Up - Schaeffer's Investment Research",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaTVpNVFhQ0ZRSUI4ZVdmd0NKT2JSMjVUalpDVkhXTlVkOVlCaHAweURQdjNiSjBsMFhIOEJyQzFEMkIxT3VBa0N1QWJTQi1wTXlKd2pYTXRvX2NFNkVvSEIwLUpwU2hSb2VpeWctTXNjN0lWcjlKTFBtbGxlaGVjUEY1QmNUdlQwbldyWkNEX2ZHamI5VFEzNnR5VDJHbFB2QnJ6RHNOSVltdw?oc=5",
-        "pub_date": "Tue, 29 Dec 2026 14:11:51 GMT"
-      },
-      {
-        "title": "Indexes Extend Losses As Treasury Yields Rise; SpaceX Leads These Four Stocks To Watch - Investor's Business Daily",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSmtUdEItS0xvb1NKWGE0NzlNc2ZKTXpKblBDNGJNSGlhTi1TdlRpd2loaV9vckZKS3FHU1F6R093UE9fNmhkelBybVc3bE8xdzhRQWg0bEZvRTBKSFBfVFgxd2JiX0ZSUnpINmVrZmgzdHp1YVNZSnRWVWpHNGV4WEhGY3VtaW5LYXhTNnpCY25Hd2JUWVRlRERiWEhRbXlvT2J3Ng?oc=5",
-        "pub_date": "Tue, 29 Dec 2026 22:56:00 GMT"
-      },
-      {
-        "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise - The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1dIeTZvekNxbXJZTnJZNU1fODViZEloLU94d0FSMW1vcE9oVzRaMWdjU095WHpUY2lPdWJwdzV5OG55V1JPa3FqVzN4WUZZLWwwVUhWY3A3VzBpYS1iOHp2NVQxZUg5b1o1Mm5KWFl6NXNuVTllMmVPY2NpOUVtWVFSbmZBRW9XQ1l6RDQ5b2JDYWtfaFp6d0hkYkZyaGhodlhBVDRiOC1WTFFYNDFWZ09VdlF0QlRhZ1ZZalE5MFk0ZXhMdHN4Y2E0NFZWdVNUQnAwZEJFRUc5NVZJZ25Ca1BQY0xiUzAwVkFv?oc=5",
-        "pub_date": "Tue, 29 Dec 2026 23:20:08 GMT"
-      },
-      {
-        "title": "Stocks Fall as Chipmakers Slide and Bond Yields Climb - Barchart.com",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM3BBbWdTcHc4dDlmRUFtdDlBZTNzNmRHcmRBWTBScTFMS3k3VlotZTF1cExpSGZ1VFRYYzNDZV9STW5zT2htWXFqMXI3M2JvRWV1ZG1tR2VhaHJYY0lCTTFBNEMxOF9qVEY4U3JOQ3BHaTc1R25Ta3NLcFZSbWktV3pyMGJxOFNFVlFWUVhjZjhnZkZaa3RXWTh6RFZIUQ?oc=5",
-        "pub_date": "Tue, 29 Dec 2026 16:11:54 GMT"
-      },
-      {
-        "title": "10-year Treasury yield tops 5.06% as investors look ahead to Fed minutes - CNBC",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hYnhlVmdsRzBiYzN1NHpnd3VFRmdscm1wUXBaeFdiVEJQeEhpQlRKN0RkMk5mNkQ0a3RMdEFHcm9GNnhvRXZLd2FFMUxvQ1MyREdDRzlUQzBQdWV6UDM2ZmtOWkZMZDltUkZ4Nk1JMDYxb0HSAXhBVV95cUxNMC03ZG1SeWk2Nkk5ZFlaRHluRnJ4WDVtQzJVX21YMTZVNWR6clFGWVdPSktyQnduYWdnanBzdk5BWkluTTdSWUJ3cUxNMS1TdEppbGdnbVZYTmhsR3JDWU1XNTNXSXpDLXo2WnVadlRWdmE0WW9SY1o?oc=5",
-        "pub_date": "Tue, 29 Dec 2026 09:23:15 GMT"
+        "title": "Treasury and European Bond Yields Rise on Geopolitical Uncertainty -- Update - marketscreener.com",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVXRNdENyX2EwbGtsbVgwNEpjNnlxRFJHSXVRU0xUTVdfcDRxN3Zwa0d2c1lSbG1sSkJQOVRrWGhyQ3F6YU0yV1R4ODZhVkRDQjdNRGR6LWRlODNwajc0R3RGb1ZrRWo2VzZBajZQdUxmR0Z0UVNPWm81Uy14d0VHNlNvd2dDLV91WjJldTg4UGZlZ0tBWDJDb0p3QVNYd0YyT1hMcExUT0tsRmhDZjk2VGE3SzhDUXUwOFV4T2lLcW82RWtT?oc=5",
+        "pub_date": "Wed, 30 Dec 2026 12:29:25 GMT"
       },
       {
         "title": "Weak Stocks and Higher Bond Yields Boost the Dollar and Weigh on Gold - Barchart.com",
@@ -979,9 +969,19 @@
         "pub_date": "Tue, 29 Dec 2026 20:31:54 GMT"
       },
       {
-        "title": "US Stocks Slip As Bond Yields Rise - Finimize",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uR0tkLUQxZ2pBMkJ5N3pheDFGdlBvdmtiR0RjeHE4aUl2dHBQUm92eU02MlZ3T0hHYmFUUXFLM2g2UnEtVDVfWUhkQ1MtTWlEWkJxRW9QN2dVLWI2OWcyN2s3N3ZkNEVUYlVBZkRaMWE?oc=5",
-        "pub_date": "Tue, 29 Dec 2026 18:12:26 GMT"
+        "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading - WSJ",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5",
+        "pub_date": "Tue, 29 Dec 2026 21:35:00 GMT"
+      },
+      {
+        "title": "Asian shares mixed as AI worries mount, yields climb - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSVE2ZWE5LXNtSk9ITi1HbXRRb3NINWE5RzlkRGIzWEtCVURtS29oZEVodWJIenRtaE90R2NuSDhwd2plQnkyZ2tmc0NsTF9ZNDVja2hxY1NsMDhhUnI1bkhmNlNCNzdzNk96ellnUEZZbmZoNWw4My1mSktQa0ZTVnBOQVY4S3NiZnd3bUxmcWVlOVlNNnp3cHdlUEkxcXlzd2s0?oc=5",
+        "pub_date": "Wed, 30 Dec 2026 09:18:35 GMT"
+      },
+      {
+        "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGlhb2Voc2pOMU1tZ19HSC01ZEtFYU43MzBGNjh0bGl5WC0zZHphOFdDRkZyd1ZQbXUwblk2V3ZOQnphRmlieF9ieEVBNjJqWE53SG1Wa3g3cFdFNG1EWU9lNnBoMDF0VURWTDVxM2N6cEtRb0tEaFRTV1pzckwwOGl2WXFNRTVMQy13S3lHR25Eb1Fk?oc=5",
+        "pub_date": "Tue, 29 Dec 2026 23:40:08 GMT"
       }
     ]
   }
